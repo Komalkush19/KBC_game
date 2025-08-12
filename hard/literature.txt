@@ -1,0 +1,25 @@
+Q101|Which novel is considered a foundational work of existential literature?|The Stranger|Crime and Punishment|Waiting for Godot|Nausea|0
+Q102|Who wrote the epic poem 'Paradise Lost'?|John Milton|Geoffrey Chaucer|William Blake|Alexander Pope|0
+Q103|What literary movement is associated with authors like Kafka and Camus?|Existentialism|Romanticism|Realism|Modernism|0
+Q104|Which poet is known for the 'Spoon River Anthology'?|Edgar Lee Masters|Robert Frost|Wallace Stevens|Carl Sandburg|0
+Q105|Who is the author of 'The Sound and the Fury'?|William Faulkner|Ernest Hemingway|F. Scott Fitzgerald|John Steinbeck|0
+Q106|What is the narrative technique called where the story is told by multiple characters?|Polyphonic narrative|Stream of consciousness|First-person narration|Third-person omniscient|0
+Q107|Who wrote 'Invisible Man' (1952)?|Ralph Ellison|James Baldwin|Richard Wright|Langston Hughes|0
+Q108|Which novel by Virginia Woolf uses stream of consciousness?|Mrs. Dalloway|To the Lighthouse|Orlando|The Waves|3
+Q109|Which literary period does 'The Canterbury Tales' belong to?|Middle English|Old English|Modern English|Early Modern English|0
+Q110|Who wrote 'Waiting for Godot'?|Samuel Beckett|Eugene Ionesco|Harold Pinter|Tom Stoppard|0
+Q111|Which author is known for writing in the Magical Realism genre?|Gabriel Garcia Marquez|J.K. Rowling|Neil Gaiman|Terry Pratchett|0
+Q112|What is the meaning of ‘metafiction’?|A story about stories|A story with a twist ending|A biography|A historical novel|0
+Q113|Who is the author of 'The Awakening'?|Kate Chopin|Charlotte Perkins Gilman|Edith Wharton|Louisa May Alcott|0
+Q114|Which poem begins with "April is the cruelest month"?|The Waste Land|The Raven|Ode to a Nightingale|The Road Not Taken|0
+Q115|Which Russian author wrote 'The Brothers Karamazov'?|Fyodor Dostoevsky|Leo Tolstoy|Anton Chekhov|Ivan Turgenev|0
+Q116|What is an unreliable narrator?|A narrator whose credibility is compromised|A narrator who lies|A third-person narrator|An omniscient narrator|0
+Q117|Which author is associated with the Harlem Renaissance?|Langston Hughes|Robert Frost|Emily Dickinson|T.S. Eliot|0
+Q118|Who wrote 'The Metamorphosis'?|Franz Kafka|Albert Camus|Jean-Paul Sartre|Fyodor Dostoevsky|0
+Q119|Which novel is considered a classic of postcolonial literature?|Midnight's Children|Things Fall Apart|Wide Sargasso Sea|All of the above|3
+Q120|What is the term for a literary work that mocks or imitates another work?|Parody|Satire|Irony|Allegory|0
+Q121|Who wrote 'Crime and Punishment'?|Fyodor Dostoevsky|Leo Tolstoy|Anton Chekhov|Vladimir Nabokov|0
+Q122|Which literary figure wrote 'The Picture of Dorian Gray'?|Oscar Wilde|George Bernard Shaw|T.S. Eliot|James Joyce|0
+Q123|What is the meaning of ‘bildungsroman’?|A coming-of-age novel|A horror novel|A mystery novel|A historical novel|0
+Q124|Who wrote 'The Color Purple'?|Alice Walker|Toni Morrison|Maya Angelou|Zora Neale Hurston|0
+Q125|Which literary technique involves mixing reality and fantasy?|Magical Realism|Surrealism|Absurdism|Modernism|0

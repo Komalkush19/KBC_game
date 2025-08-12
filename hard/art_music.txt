@@ -1,0 +1,25 @@
+Q101|Who composed the twelve-tone technique in music?|Arnold Schoenberg|Igor Stravinsky|Anton Webern|Alban Berg|0
+Q102|Which painting is considered the first example of Abstract art?|Composition VII by Kandinsky|The Starry Night by Van Gogh|Les Demoiselles d'Avignon by Picasso|The Persistence of Memory by Dalí|0
+Q103|What is the name of the sculptor who created 'Bird in Space'?|Constantin Brâncuși|Henry Moore|Auguste Rodin|Alberto Giacometti|0
+Q104|Who is the composer of the minimalist piece 'Music for 18 Musicians'?|Steve Reich|Philip Glass|Terry Riley|John Adams|0
+Q105|In what century did the Baroque period begin?|17th|16th|18th|19th|0
+Q106|Which artist pioneered the technique of drip painting?|Jackson Pollock|Wassily Kandinsky|Piet Mondrian|Mark Rothko|0
+Q107|What is 'Chiaroscuro' in art?|Use of strong contrasts between light and dark|A sculpture technique|A color palette|A painting style|0
+Q108|Which composer wrote the opera 'Wozzeck'?|Alban Berg|Gustav Mahler|Richard Wagner|Giacomo Puccini|0
+Q109|What does the term 'Fugue' mean in music?|A compositional technique with interwoven voices|A fast tempo|A type of dance|A musical instrument|0
+Q110|Who painted 'Nighthawks'?|Edward Hopper|Grant Wood|Norman Rockwell|Andrew Wyeth|0
+Q111|Which art movement is associated with Sigmund Freud's theories of the unconscious?|Surrealism|Expressionism|Cubism|Realism|0
+Q112|What is the name of the 20th-century avant-garde music style involving chance elements?|Aleatoric music|Minimalism|Serialism|Neo-Classicism|0
+Q113|Who sculpted 'The Thinker'?|Auguste Rodin|Michelangelo|Donatello|Henry Moore|0
+Q114|Which artist is known for his work 'The Treachery of Images' (This is not a pipe)?|René Magritte|Salvador Dalí|Pablo Picasso|Joan Miró|0
+Q115|What is the defining characteristic of Futurism in art?|Focus on movement and technology|Focus on emotion|Focus on nature|Focus on classical themes|0
+Q116|Who composed 'Appalachian Spring'?|Aaron Copland|George Gershwin|Leonard Bernstein|Samuel Barber|0
+Q117|Which instrument did Clara Schumann famously play?|Piano|Violin|Cello|Flute|0
+Q118|What is the purpose of a 'cantus firmus' in Renaissance music?|A fixed melody around which other parts are composed|A rhythmic pattern|A dance|A type of song|0
+Q119|Which painter was a leading figure of the Fauvist movement?|Henri Matisse|Georges Braque|Pablo Picasso|Paul Cézanne|0
+Q120|Which 20th-century composer is famous for incorporating jazz elements into classical music?|George Gershwin|Igor Stravinsky|Arnold Schoenberg|Dmitri Shostakovich|0
+Q121|What is 'synesthesia' in relation to art and music?|A condition where senses are crossed (e.g., seeing colors when hearing music)|A musical technique|A painting style|A compositional form|0
+Q122|Which architect designed the Guggenheim Museum in New York?|Frank Lloyd Wright|Le Corbusier|Ludwig Mies van der Rohe|Zaha Hadid|0
+Q123|Which piece is known as the first full-length ballet with a narrative storyline?|The Nutcracker|Giselle|Swan Lake|La Sylphide|0
+Q124|What is the key feature of Baroque music?|Ornamentation and contrast|Simple melody|Electronic sounds|Minimalism|0
+Q125|Which artist is known for the 'Color Field' painting style?|Mark Rothko|Jackson Pollock|Andy Warhol|Willem de Kooning|0

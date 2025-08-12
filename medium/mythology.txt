@@ -1,0 +1,50 @@
+Q51|Who was the Greek goddess of the hearth and home?|Hestia|Demeter|Hera|Athena|0
+Q52|What is the name of the river that souls must cross in Greek mythology to reach the Underworld?|Styx|Lethe|Acheron|Phlegethon|0
+Q53|Which Norse god is known as the “Allfather”?|Odin|Thor|Loki|Frey|0
+Q54|Who was the Greek goddess of the seasons?|Persephone|Demeter|Hera|Artemis|0
+Q55|In Hindu mythology, who is the goddess of learning and arts?|Saraswati|Lakshmi|Parvati|Durga|0
+Q56|What creature in Greek mythology has the body of a lion, goat’s head, and serpent tail?|Chimera|Griffin|Cerberus|Minotaur|0
+Q57|Who was the Greek god of the forge and blacksmiths?|Hephaestus|Ares|Apollo|Hermes|0
+Q58|In Norse myth, what is the name of the serpent destined to fight Thor during Ragnarok?|Jormungandr|Fenrir|Nidhogg|Surtr|0
+Q59|Who was the Greek hero that led the Argonauts?|Jason|Perseus|Heracles|Odysseus|0
+Q60|What is the name of the Greek goddess of vengeance?|Nemesis|Nike|Iris|Hecate|0
+Q61|In Hinduism, who is the god associated with the wind?|Vayu|Agni|Indra|Varuna|0
+Q62|Who is the Norse god associated with wisdom and poetry?|Odin|Loki|Thor|Heimdall|0
+Q63|Which Greek mythological figure flew too close to the sun?|Icarus|Daedalus|Prometheus|Perseus|0
+Q64|What is the name of the nine-headed water monster in Hindu mythology?|Shesha|Naga|Kaliya|Makara|0
+Q65|Who is the Greek goddess of magic and witchcraft?|Hecate|Circe|Medea|Persephone|0
+Q66|In Roman mythology, who is the god of the underworld?|Pluto|Hades|Neptune|Mars|0
+Q67|What is the name of the Norse goddess of death and ruler of Helheim?|Hel|Freyja|Frigg|Skadi|0
+Q68|Who was the Greek god of sleep?|Hypnos|Morpheus|Thanatos|Nyx|0
+Q69|What is the Hindu festival of lights dedicated to?|Lakshmi|Durga|Saraswati|Parvati|0
+Q70|Who was the Greek hero that killed the Gorgon Medusa?|Perseus|Theseus|Heracles|Jason|0
+Q71|Which creature in Greek mythology has the face of a woman and the body of a lion?|Sphinx|Griffin|Chimera|Minotaur|0
+Q72|Who was the Norse goddess of the hunt?|Skadi|Freyja|Hel|Frigg|0
+Q73|What is the name of the Greek god of the sea horses and earthquakes?|Poseidon|Neptune|Zeus|Hades|0
+Q74|Who was the Hindu goddess of power and war?|Durga|Kali|Parvati|Lakshmi|0
+Q75|Which Roman god was known as the god of boundaries and doorways?|Janus|Mars|Mercury|Saturn|0
+Q76|What is the name of the Greek underworld river of forgetfulness?|Lethe|Styx|Acheron|Phlegethon|0
+Q77|Who was the Greek god of dreams?|Morpheus|Hypnos|Thanatos|Hermes|0
+Q78|In Norse mythology, which creature is the giant wolf?|Fenrir|Jormungandr|Nidhogg|Surtr|0
+Q79|Who was the first woman in Greek mythology to be punished by the gods with snakes for hair?|Medusa|Echidna|Hecate|Circe|0
+Q80|What is the name of the celestial cow in Hindu mythology?|Kamadhenu|Surabhi|Nandi|Vasuki|0
+Q81|Who was the god of the sun in Roman mythology?|Sol|Apollo|Mars|Jupiter|0
+Q82|Which Greek goddess personifies victory?|Nike|Athena|Artemis|Hera|0
+Q83|Who was the Norse god of fertility and prosperity?|Freyr|Odin|Thor|Loki|0
+Q84|Which creature in Greek mythology is known for luring sailors to their deaths with song?|Siren|Harpy|Gorgon|Cyclops|0
+Q85|Who was the Hindu god of fire?|Agni|Indra|Vayu|Varuna|0
+Q86|Which Roman goddess was worshipped as the goddess of agriculture?|Ceres|Venus|Minerva|Diana|0
+Q87|What is the name of the three sisters who control fate in Greek mythology?|The Fates|The Muses|The Graces|The Norns|0
+Q88|Who is the Norse god who guards the Bifrost Bridge?|Heimdall|Odin|Thor|Loki|0
+Q89|What is the name of the Greek god of war?|Ares|Mars|Hephaestus|Apollo|0
+Q90|Which Hindu goddess is often depicted with a lion or tiger?|Durga|Parvati|Lakshmi|Saraswati|0
+Q91|Who is the mother of the Greek god Apollo?|Leto|Hera|Demeter|Athena|0
+Q92|What is the Greek mythological place where heroes go after death?|Elysium|Hades|Tartarus|Asphodel Meadows|0
+Q93|Which creature is a giant one-eyed monster in Greek mythology?|Cyclops|Minotaur|Hydra|Cerberus|0
+Q94|In Norse myth, what is the name of the fire giant who leads the forces of chaos?|Surtr|Fenrir|Jormungandr|Nidhogg|0
+Q95|Who is the Hindu god of wealth and prosperity?|Kubera|Vishnu|Indra|Agni|0
+Q96|What is the Roman name for the Greek god Hermes?|Mercury|Mars|Jupiter|Neptune|0
+Q97|Which goddess is associated with the moon in Roman mythology?|Luna|Diana|Minerva|Vesta|0
+Q98|Who was the Greek goddess of love and desire?|Aphrodite|Hera|Athena|Demeter|0
+Q99|Which Norse goddess is the wife of Odin?|Frigg|Freyja|Hel|Skadi|0
+Q100|Who is the Hindu god known as the remover of obstacles?|Ganesha|Vishnu|Shiva|Brahma|0

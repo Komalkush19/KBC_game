@@ -1,0 +1,50 @@
+Q51|Which novel explores themes of colonialism and post-colonialism in Africa?|Things Fall Apart|Heart of Darkness|Wide Sargasso Sea|Cry, the Beloved Country|0
+Q52|Who wrote 'Beloved', a novel about slavery in America?|Toni Morrison|Alice Walker|Maya Angelou|Zora Neale Hurston|0
+Q53|What is the narrative style of 'The Great Gatsby'?|First-person|Third-person omniscient|Second-person|Stream of consciousness|0
+Q54|Who is the author of 'One Hundred Years of Solitude'?|Gabriel Garcia Marquez|Isabel Allende|Jorge Luis Borges|Mario Vargas Llosa|0
+Q55|Which Shakespeare play features the line "To be, or not to be"?|Hamlet|Macbeth|Othello|King Lear|0
+Q56|What is the setting of 'Heart of Darkness'?|The Congo|India|South Africa|Egypt|0
+Q57|Which literary movement is known for its focus on the unconscious mind?|Modernism|Romanticism|Realism|Postmodernism|0
+Q58|Who wrote 'The Bell Jar'?|Sylvia Plath|Virginia Woolf|Anne Sexton|T.S. Eliot|0
+Q59|What is the main theme of 'The Stranger' by Albert Camus?|Absurdism|Love|War|Revenge|0
+Q60|Who is the author of 'Invisible Man'?|Ralph Ellison|James Baldwin|Langston Hughes|Richard Wright|0
+Q61|Which poet wrote 'The Waste Land'?|T.S. Eliot|Ezra Pound|W.B. Yeats|Wallace Stevens|0
+Q62|Who wrote 'Mrs. Dalloway'?|Virginia Woolf|James Joyce|D.H. Lawrence|E.M. Forster|0
+Q63|What is the term for a story that uses symbols to represent ideas?|Allegory|Fable|Myth|Parable|0
+Q64|Who is the author of 'Midnight’s Children'?|Salman Rushdie|Arundhati Roy|Jhumpa Lahiri|Kiran Desai|0
+Q65|Which novel features the character Humbert Humbert?|Lolita|Pale Fire|The Sound and the Fury|Catch-22|0
+Q66|Who wrote 'The Road Not Taken'?|Robert Frost|Emily Dickinson|Walt Whitman|William Blake|0
+Q67|What is ‘stream of consciousness’ in literature?|Narrative style showing character’s thoughts|A poetic form|A type of dialogue|A plot device|0
+Q68|Who wrote 'Catch-22'?|Joseph Heller|Kurt Vonnegut|Herman Melville|Ernest Hemingway|0
+Q69|Which author is associated with magical realism?|Gabriel Garcia Marquez|Ernest Hemingway|F. Scott Fitzgerald|William Faulkner|0
+Q70|What is the significance of the green light in 'The Great Gatsby'?|Hope and the American Dream|Danger|Wealth|Love|0
+Q71|Who wrote 'A Passage to India'?|E.M. Forster|Rudyard Kipling|Joseph Conrad|D.H. Lawrence|0
+Q72|Which novel is a famous example of postcolonial literature?|Wide Sargasso Sea|Heart of Darkness|Things Fall Apart|All of the above|3
+Q73|Who is the author of 'Jane Eyre'?|Charlotte Brontë|Emily Brontë|Anne Brontë|George Eliot|0
+Q74|What does ‘bildungsroman’ mean?|Coming-of-age novel|Mystery novel|Historical novel|Romantic novel|0
+Q75|Who wrote 'The Canterbury Tales'?|Geoffrey Chaucer|John Milton|William Blake|William Wordsworth|0
+Q76|Which novel is narrated by a unreliable narrator?|The Catcher in the Rye|The Great Gatsby|To Kill a Mockingbird|Pride and Prejudice|0
+Q77|Who wrote 'The Color Purple'?|Alice Walker|Toni Morrison|Maya Angelou|Zora Neale Hurston|0
+Q78|What is the main theme of 'Lord of the Flies'?|Civilization vs. Savagery|Love|War|Adventure|0
+Q79|Who is the author of 'Heart of Darkness'?|Joseph Conrad|Charles Dickens|Mark Twain|Henry James|0
+Q80|Which poet is famous for the collection 'Leaves of Grass'?|Walt Whitman|Robert Frost|Emily Dickinson|Langston Hughes|0
+Q81|Who wrote 'The Stranger'?|Albert Camus|Jean-Paul Sartre|Franz Kafka|Fyodor Dostoevsky|0
+Q82|What is the term for a recurring theme or idea in literature?|Motif|Symbol|Theme|Allegory|0
+Q83|Who wrote 'Blood Meridian'?|Cormac McCarthy|Cormac O’Connor|Jim Harrison|Philip Roth|0
+Q84|Which author wrote 'The Handmaid’s Tale'?|Margaret Atwood|Ursula K. Le Guin|Octavia Butler|Isabel Allende|0
+Q85|What does ‘postmodernism’ emphasize?|Fragmentation and unreliable narration|Order and clarity|Romantic ideals|Traditional narrative|0
+Q86|Who is the author of 'Beloved'?|Toni Morrison|Alice Walker|Maya Angelou|Zora Neale Hurston|0
+Q87|Which novel explores the theme of identity and race in America?|Invisible Man|Native Son|The Bluest Eye|All of the above|3
+Q88|Who wrote 'Dracula'?|Bram Stoker|Mary Shelley|Edgar Allan Poe|H.P. Lovecraft|0
+Q89|What is the literary term for giving human traits to non-human things?|Personification|Metaphor|Simile|Hyperbole|0
+Q90|Who is the author of 'Slaughterhouse-Five'?|Kurt Vonnegut|Joseph Heller|Philip K. Dick|Ray Bradbury|0
+Q91|What is the setting of 'The Scarlet Letter'?|Puritan New England|Medieval England|Colonial India|Victorian England|0
+Q92|Who wrote 'The Bell Jar'?|Sylvia Plath|Virginia Woolf|Anne Sexton|T.S. Eliot|0
+Q93|What is the meaning of ‘dystopia’?|A society characterized by human misery|An ideal society|A fantasy world|A historical setting|0
+Q94|Who is the author of 'Lolita'?|Vladimir Nabokov|J.D. Salinger|William Faulkner|John Steinbeck|0
+Q95|What is the meaning of ‘epistolary novel’?|A novel written as letters|A novel written in poems|A novel told in flashbacks|A novel with multiple narrators|0
+Q96|Who wrote 'A Tale of Two Cities'?|Charles Dickens|William Thackeray|Thomas Hardy|George Eliot|0
+Q97|Which author is famous for his stream of consciousness writing style?|James Joyce|Ernest Hemingway|F. Scott Fitzgerald|William Faulkner|0
+Q98|What is the central theme of 'The Great Gatsby'?|The American Dream|Love and War|Friendship|Betrayal|0
+Q99|Who wrote 'The Jungle Book'?|Rudyard Kipling|Joseph Rudyard|Mark Twain|Lewis Carroll|0
+Q100|Which literary device involves exaggeration for effect?|Hyperbole|Metaphor|Simile|Irony|0

@@ -1,0 +1,39 @@
+Q51|Which mountain range is known as the "Roof of the World"?|Pamirs|Himalayas|Alps|Andes|0
+Q52|What is the capital of Bhutan?|Thimphu|Paro|Phuentsholing|Punakha|0
+Q53|Which desert is located in northern China and southern Mongolia?|Gobi Desert|Thar Desert|Karakum Desert|Kalahari Desert|0
+Q54|Which sea lies between Africa and the Arabian Peninsula?|Red Sea|Mediterranean Sea|Caspian Sea|Black Sea|0
+Q55|Which country has the most volcanoes?|Indonesia|Japan|USA|Italy|0
+Q56|What is the name of the longest mountain range in South America?|Andes|Rockies|Alps|Himalayas|0
+Q57|Which river flows through the Grand Canyon?|Colorado River|Mississippi River|Rio Grande|Columbia River|0
+Q58|Which African country was never colonized by a European power?|Ethiopia|Nigeria|Ghana|Kenya|0
+Q59|Which country has the most UNESCO World Heritage Sites?|Italy|China|Spain|France|0
+Q60|Which country has the most time zones?|France|Russia|USA|China|0
+Q61|Which city is known as the "City of a Hundred Spires"?|Prague|Vienna|Budapest|Krakow|0
+Q62|Which lake is the deepest in the world?|Lake Baikal|Lake Tanganyika|Lake Superior|Caspian Sea|0
+Q63|Which is the longest river in Europe?|Volga|Danube|Rhine|Dnieper|0
+Q64|Which country is home to the ancient city of Machu Picchu?|Peru|Chile|Bolivia|Ecuador|0
+Q65|Which island is the largest in the Mediterranean Sea?|Sicily|Cyprus|Crete|Sardinia|0
+Q66|What is the capital of Kazakhstan?|Nur-Sultan|Almaty|Astana|Shymkent|0
+Q67|Which country borders both the Atlantic Ocean and the Mediterranean Sea?|Spain|Morocco|France|Portugal|0
+Q68|Which mountain is the highest peak in the Alps?|Mont Blanc|Matterhorn|Dufourspitze|Grossglockner|0
+Q69|Which river runs through Baghdad?|Tigris|Euphrates|Jordan|Nile|0
+Q70|Which country is the largest in the Caribbean?|Cuba|Hispaniola|Jamaica|Puerto Rico|0
+Q71|Which peninsula is known as the "toe" of Italy?|Calabria|Sicily|Apulia|Tuscany|0
+Q72|Which African country has two capital cities?|South Africa|Nigeria|Kenya|Egypt|0
+Q73|What is the capital city of Mongolia?|Ulaanbaatar|Erdenet|Darkhan|Choibalsan|0
+Q74|Which river is known as the longest in South America?|Amazon|Orinoco|Paraná|Magdalena|0
+Q75|Which US state is known as the "Last Frontier"?|Alaska|Hawaii|Montana|Wyoming|0
+Q76|Which country has the most glaciers outside the polar regions?|Chile|Canada|USA|Russia|0
+Q77|Which strait separates Asia and North America?|Bering Strait|Strait of Malacca|Strait of Gibraltar|Bosporus|0
+Q78|Which mountain range runs along the western coast of South America?|Andes|Rockies|Alps|Himalayas|0
+Q79|Which country is known for its "Loess Plateau"?|China|Mongolia|Russia|Kazakhstan|0
+Q80|What is the name of the desert located in southern Africa?|Kalahari|Sahara|Namib|Gobi|0
+Q81|Which river is the longest in Australia?|Murray|Darling|Murrumbidgee|Snowy|0
+Q82|What is the capital of New Zealand?|Wellington|Auckland|Christchurch|Hamilton|0
+Q83|Which European city is divided by the Danube River?|Budapest|Vienna|Belgrade|Prague|0
+Q84|Which island country is located northeast of Madagascar?|Seychelles|Comoros|Mauritius|Maldives|0
+Q85|Which US state contains the geographic center of North America?|North Dakota|South Dakota|Kansas|Nebraska|0
+Q86|What is the highest mountain peak in North America?|Denali|Mount Logan|Mount Saint Elias|Pico de Orizaba|0
+Q87|Which river forms the natural border between the USA and Canada in the Great Lakes region?|St. Lawrence River|Mississippi River|Columbia River|Colorado River|0
+Q88|Which country is the largest producer of diamonds?|Russia|Botswana|Canada|South Africa|0
+Q89|Which island is shared by two countries, Haiti and the Dominican Republic?

@@ -1,0 +1,50 @@
+Q1|What is the chemical symbol for water?|H2O|CO2|O2|NaCl|0
+Q2|Who developed the theory of relativity?|Albert Einstein|Isaac Newton|Galileo Galilei|Nikola Tesla|0
+Q3|What planet is known as the Red Planet?|Mars|Venus|Jupiter|Saturn|0
+Q4|What gas do plants absorb for photosynthesis?|Carbon dioxide|Oxygen|Nitrogen|Hydrogen|0
+Q5|What is the speed of light?|299,792 km/s|150,000 km/s|1,000 km/s|3,000 km/s|0
+Q6|Which device is used to measure temperature?|Thermometer|Barometer|Hygrometer|Anemometer|0
+Q7|What force keeps us on the ground?|Gravity|Magnetism|Friction|Electricity|0
+Q8|What is the basic unit of life?|Cell|Atom|Molecule|Organ|0
+Q9|Which element has the atomic number 1?|Hydrogen|Helium|Oxygen|Carbon|0
+Q10|What part of the plant conducts photosynthesis?|Leaf|Root|Stem|Flower|0
+Q11|What is the largest organ in the human body?|Skin|Liver|Heart|Lungs|0
+Q12|Who invented the telephone?|Alexander Graham Bell|Thomas Edison|Nikola Tesla|Guglielmo Marconi|0
+Q13|What is the boiling point of water at sea level?|100°C|90°C|80°C|110°C|0
+Q14|Which planet has rings?|Saturn|Mars|Earth|Venus|0
+Q15|What does DNA stand for?|Deoxyribonucleic Acid|Dinucleic Acid|Dicarboxylic Acid|Deoxymolecular Acid|0
+Q16|What type of energy does a battery store?|Chemical energy|Thermal energy|Mechanical energy|Nuclear energy|0
+Q17|Which organ pumps blood throughout the body?|Heart|Lungs|Kidneys|Brain|0
+Q18|What is the main gas in Earth’s atmosphere?|Nitrogen|Oxygen|Carbon dioxide|Argon|0
+Q19|What is the unit of electric current?|Ampere|Volt|Ohm|Watt|0
+Q20|Who is known as the father of modern physics?|Isaac Newton|Albert Einstein|Galileo Galilei|Nikola Tesla|0
+Q21|What is the chemical formula for table salt?|NaCl|KCl|CaCl2|MgCl2|0
+Q22|What is the center of an atom called?|Nucleus|Electron|Proton|Neutron|0
+Q23|Which planet is closest to the Sun?|Mercury|Venus|Earth|Mars|0
+Q24|What kind of animal is a frog?|Amphibian|Reptile|Mammal|Bird|0
+Q25|What is the process by which plants make their food?|Photosynthesis|Respiration|Fermentation|Digestion|0
+Q26|What do bees collect from flowers?|Nectar|Pollen|Honey|Leaves|0
+Q27|Which gas is essential for respiration?|Oxygen|Carbon dioxide|Nitrogen|Hydrogen|0
+Q28|What do you call a scientist who studies stars?|Astronomer|Biologist|Physicist|Chemist|0
+Q29|Which part of the body controls thoughts and emotions?|Brain|Heart|Liver|Kidneys|0
+Q30|What is an example of renewable energy?|Solar energy|Coal|Oil|Natural gas|0
+Q31|Which planet is known for its Great Red Spot?|Jupiter|Mars|Saturn|Neptune|0
+Q32|What type of blood cells help fight infections?|White blood cells|Red blood cells|Platelets|Plasma|0
+Q33|What is the SI unit of force?|Newton|Joule|Watt|Pascal|0
+Q34|Who invented the light bulb?|Thomas Edison|Nikola Tesla|Alexander Graham Bell|Benjamin Franklin|0
+Q35|Which part of the cell contains genetic material?|Nucleus|Cytoplasm|Cell membrane|Mitochondria|0
+Q36|What does the abbreviation CPU stand for in computers?|Central Processing Unit|Computer Power Unit|Central Program Unit|Control Processing Unit|0
+Q37|Which planet has the most moons?|Saturn|Jupiter|Mars|Earth|0
+Q38|What is the freezing point of water?|0°C|32°C|100°C|-10°C|0
+Q39|What type of rock is formed from cooled lava?|Igneous|Sedimentary|Metamorphic|Fossil|0
+Q40|What is the main gas produced by burning fossil fuels?|Carbon dioxide|Oxygen|Methane|Nitrogen|0
+Q41|Which invention is credited to the Wright brothers?|Airplane|Television|Telephone|Car|0
+Q42|What is the main component of the sun?|Hydrogen|Helium|Oxygen|Carbon|0
+Q43|What kind of waves are used in microwaves?|Microwaves|Radio waves|Gamma rays|X-rays|0
+Q44|Which scientist discovered penicillin?|Alexander Fleming|Marie Curie|Louis Pasteur|Isaac Newton|0
+Q45|What is a virus?|A microscopic infectious agent|A type of bacteria|A cell|A molecule|0
+Q46|What is the speed of sound approximately?|343 m/s|1500 m/s|300,000 km/s|100 m/s|0
+Q47|What is the hardest natural substance on Earth?|Diamond|Gold|Quartz|Iron|0
+Q48|What organ filters waste from the blood?|Kidneys|Liver|Heart|Lungs|0
+Q49|What is the study of living organisms called?|Biology|Geology|Chemistry|Physics|0
+Q50|Which device converts chemical energy into electrical energy?|Battery|Generator|Transformer|Motor|0

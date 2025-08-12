@@ -1,0 +1,25 @@
+Q101|Which country was formerly known as Ceylon?|Sri Lanka|Maldives|Bangladesh|Nepal|0
+Q102|What is the name of the tectonic plate that covers most of Europe?|Eurasian Plate|African Plate|North American Plate|Pacific Plate|0
+Q103|Which river is considered the longest in Asia?|Yangtze|Yellow River|Mekong|Ganges|0
+Q104|Which desert is the largest cold desert in the world?|Antarctic Desert|Gobi Desert|Karakum Desert|Great Basin Desert|0
+Q105|What is the name of the deepest ocean trench?|Mariana Trench|Tonga Trench|Java Trench|Kuril-Kamchatka Trench|0
+Q106|Which country is home to the world’s largest hot desert?|Egypt|Saudi Arabia|Australia|Sudan|0
+Q107|Which country has the world’s largest wetland?|Brazil|Russia|Canada|Bangladesh|0
+Q108|Which mountain is known as the “Savage Mountain” due to its extreme difficulty?|K2|Everest|Kangchenjunga|Nanga Parbat|0
+Q109|Which lake is the largest freshwater lake by volume?|Lake Baikal|Lake Superior|Lake Tanganyika|Lake Victoria|0
+Q110|What is the term for the circular currents found in oceans?|Gyres|Eddies|Riptides|Upwellings|0
+Q111|Which country is home to the Great Victoria Desert?|Australia|South Africa|Namibia|Chile|0
+Q112|Which country is home to the ancient city of Timbuktu?|Mali|Niger|Nigeria|Chad|0
+Q113|What is the name of the tectonic boundary between the Pacific Plate and the North American Plate?|San Andreas Fault|Mid-Atlantic Ridge|East Pacific Rise|Ring of Fire|0
+Q114|Which island country is located in the Indian Ocean and known for its biodiversity?|Madagascar|Sri Lanka|Maldives|Seychelles|0
+Q115|Which river is the largest tributary of the Amazon River?|Madeira River|Negro River|Purus River|Tapajós River|0
+Q116|Which mountain range is the oldest in the world?|Aravalli Range|Himalayas|Andes|Rockies|0
+Q117|Which country’s capital city is located on two continents?|Turkey (Istanbul)|Russia (Moscow)|Kazakhstan (Nur-Sultan)|Egypt (Cairo)|0
+Q118|Which desert is the second largest in the world after the Antarctic Desert?|Sahara Desert|Gobi Desert|Kalahari Desert|Arabian Desert|0
+Q119|Which country contains the most UNESCO World Heritage Sites in Africa?|South Africa|Egypt|Morocco|Ethiopia|0
+Q120|What is the largest island in the Mediterranean Sea?|Sicily|Corsica|Crete|Cyprus|0
+Q121|Which strait connects the Black Sea to the Mediterranean Sea?|Bosporus Strait|Dardanelles Strait|Strait of Gibraltar|Strait of Hormuz|0
+Q122|Which country is known as the “Land of the Thousand Lakes”?|Finland|Sweden|Canada|Norway|0
+Q123|What is the capital of the island nation of Comoros?|Moroni|Victoria|Port Louis|Saint-Denis|0
+Q124|Which river is the longest in Africa?|Nile|Congo|Niger|Zambezi|0
+Q125|What is the name of the plateau that covers most of Tibet?|Tibetan Plateau|Deccan Plateau|Colorado Plateau|Altiplano Plateau|0

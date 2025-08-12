@@ -1,0 +1,50 @@
+Q1|Who painted the Mona Lisa?|Leonardo da Vinci|Vincent van Gogh|Pablo Picasso|Claude Monet|0
+Q2|What instrument has 88 keys?|Guitar|Violin|Piano|Flute|2
+Q3|Which musical note comes after 'Do'?|Re|Mi|Fa|So|0
+Q4|The sculpture 'David' was created by?|Michelangelo|Donatello|Raphael|Bernini|0
+Q5|Which band released the album 'Abbey Road'?|The Beatles|The Rolling Stones|Queen|Pink Floyd|0
+Q6|What colors are primary in painting?|Red, Yellow, Blue|Green, Orange, Purple|Black, White, Grey|Pink, Brown, Cyan|0
+Q7|Who is known as the "King of Pop"?|Michael Jackson|Elvis Presley|Prince|Freddie Mercury|0
+Q8|The art movement with surreal, dreamlike imagery is called?|Cubism|Surrealism|Impressionism|Realism|1
+Q9|Which instrument uses a bow?|Violin|Trumpet|Drums|Saxophone|0
+Q10|Where is the Louvre Museum located?|London|Paris|Rome|New York|1
+Q11|Who composed the 'Four Seasons'?|Mozart|Beethoven|Vivaldi|Bach|2
+Q12|Which artist cut off his own ear?|Vincent van Gogh|Claude Monet|Salvador Dalí|Edvard Munch|0
+Q13|Which instrument is made of brass?|Trumpet|Flute|Guitar|Piano|0
+Q14|What do you call a painting done on wet plaster?|Fresco|Oil Painting|Watercolor|Tempera|0
+Q15|Which singer is known for the song 'Hello'?|Adele|Beyoncé|Taylor Swift|Lady Gaga|0
+Q16|What style of music did Elvis Presley popularize?|Jazz|Rock and Roll|Classical|Reggae|1
+Q17|The famous painting "Starry Night" was created by?|Vincent van Gogh|Pablo Picasso|Claude Monet|Leonardo da Vinci|0
+Q18|Which country is famous for Flamenco dance and music?|Spain|Italy|France|Brazil|0
+Q19|Which art technique uses tiny dots to create an image?|Pointillism|Cubism|Graffiti|Surrealism|0
+Q20|What is the name of a female singer in an opera?|Soprano|Tenor|Alto|Baritone|0
+Q21|Who painted 'The Persistence of Memory' featuring melting clocks?|Salvador Dalí|Picasso|Van Gogh|Monet|0
+Q22|Which instrument has strings and is played with fingers or a pick?|Guitar|Trumpet|Drums|Flute|0
+Q23|Which color is created by mixing red and blue?|Purple|Green|Orange|Yellow|0
+Q24|What is a group of singers called?|Orchestra|Choir|Band|Duo|1
+Q25|Which musical symbol indicates the pitch of a note?|Clef|Rest|Staff|Sharp|0
+Q26|The painting style with small brush strokes and emphasis on light is?|Impressionism|Cubism|Realism|Pop Art|0
+Q27|Who is the artist behind 'Guernica'?|Pablo Picasso|Salvador Dalí|Claude Monet|Andy Warhol|0
+Q28|What instrument is the saxophone?|Woodwind|String|Percussion|Brass|0
+Q29|Which famous composer was deaf?|Beethoven|Mozart|Chopin|Bach|0
+Q30|What is the term for the loudness of music?|Tempo|Pitch|Volume|Harmony|2
+Q31|Which art form involves carving into stone or wood?|Sculpture|Painting|Photography|Collage|0
+Q32|The Beatles originated from which country?|USA|England|Canada|Australia|1
+Q33|What is the name of the art movement featuring bold colors and abstract shapes?|Cubism|Pop Art|Surrealism|Baroque|1
+Q34|Which musical instrument has black and white keys?|Piano|Violin|Guitar|Drums|0
+Q35|Who painted the ceiling of the Sistine Chapel?|Michelangelo|Raphael|Leonardo da Vinci|Donatello|0
+Q36|Which genre of music is characterized by strong beats and rap vocals?|Hip-Hop|Classical|Jazz|Country|0
+Q37|What do painters use to mix colors?|Palette|Canvas|Brush|Easel|0
+Q38|Which artist is famous for Campbell's Soup Cans artwork?|Andy Warhol|Pablo Picasso|Claude Monet|Jackson Pollock|0
+Q39|What is a 'sonata'?|A musical composition|A painting technique|A dance style|A type of sculpture|0
+Q40|Which instrument is known for its 6 strings and popular in rock music?|Guitar|Flute|Trumpet|Piano|0
+Q41|What does a conductor use to lead an orchestra?|Baton|Microphone|Sheet Music|Violin|0
+Q42|Which art style focuses on realistic and accurate depiction?|Realism|Cubism|Impressionism|Surrealism|0
+Q43|Who is known for painting 'The Scream'?|Edvard Munch|Vincent van Gogh|Claude Monet|Salvador Dalí|0
+Q44|Which instrument is played by striking with sticks?|Drums|Guitar|Violin|Trumpet|0
+Q45|Which artist is famous for abstract drip painting?|Jackson Pollock|Pablo Picasso|Claude Monet|Andy Warhol|0
+Q46|What is the main material in a watercolor painting?|Water|Oil|Acrylic|Charcoal|0
+Q47|Which dance form originated in Argentina?|Tango|Ballet|Salsa|Hip-Hop|0
+Q48|Who composed the ballet 'Swan Lake'?|Tchaikovsky|Mozart|Beethoven|Chopin|0
+Q49|What do you call a person who writes songs?|Lyricist|Painter|Composer|Poet|0
+Q50|Which instrument is typically made of wood and blown into?|Clarinet|Trumpet|Piano|Drums|0

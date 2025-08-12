@@ -1,0 +1,50 @@
+Q51|Who was the first Prime Minister of Nepal after the 1951 revolution?|Matrika Prasad Koirala|B.P. Koirala|Tulsi Giri|Surya Bahadur Thapa|0
+Q52|Which movement led to the end of the Rana regime in Nepal?|1951 Revolution|Jana Andolan I|People’s Movement II|Panchayat Movement|0
+Q53|Who was the first Speaker of the Nepali Parliament?|Ram Chandra Paudel|Subarna Shamsher Rana|Krishna Prasad Bhattarai|Surya Bahadur Thapa|0
+Q54|When was the Nepal Rastra Bank established?|1956|1945|1960|1951|0
+Q55|Who was the founder of the Nepali Congress party?|B.P. Koirala|Matrika Prasad Koirala|Ganesh Man Singh|Subarna Shamsher Rana|3
+Q56|Which king introduced the first written constitution in Nepal?|King Mahendra|King Tribhuvan|King Birendra|King Gyanendra|0
+Q57|What was the year of the first general election in Nepal?|1959|1990|1960|2008|0
+Q58|Who was the leader of the 1990 Jana Andolan?|B.P. Koirala|Ganesh Man Singh|Pushpa Kamal Dahal|Sher Bahadur Deuba|1
+Q59|Which was the first political party formed in Nepal?|Nepali Congress|Rastriya Prajatantra Party|CPN-UML|Nepal Communist Party|0
+Q60|What was the main cause of the Maoist insurgency that started in 1996?|End of monarchy and socio-economic reforms|Foreign invasion|Religious conflict|Territorial disputes|0
+Q61|Who was the longest serving Prime Minister of Nepal?|Surya Bahadur Thapa|B.P. Koirala|Sher Bahadur Deuba|Girija Prasad Koirala|3
+Q62|Which treaty officially recognized Nepal's sovereignty with British India?|Treaty of Sugauli|Treaty of Kathmandu|Treaty of Delhi|Treaty of Gandaki|1
+Q63|Who was the first female President of Nepal?|Bidhya Devi Bhandari|Sushila Karki|Onsari Gharti|Hisila Yami|0
+Q64|Which year was the interim constitution of Nepal promulgated?|2007|2008|1990|2015|0
+Q65|What political system replaced the monarchy in Nepal after 2008?|Federal Democratic Republic|Constitutional Monarchy|Absolute Monarchy|Military Rule|0
+Q66|Who was the first Chief Justice of Nepal?|Hari Prasad Pradhan|Kedar Nath Upadhyay|Ananda Prasad Pokharel|Dinesh Kumar Upadhyay|0
+Q67|Which Nepali king was famous for his environmental conservation efforts?|King Birendra|King Mahendra|King Tribhuvan|King Gyanendra|0
+Q68|Who wrote the novel “Basain”, depicting rural Nepali life?|Krishna Dharabasi|Parijat|Lil Bahadur Chettri|Dhruba Chandra Gautam|2
+Q69|When did Nepal join the United Nations?|1955|1948|1960|1971|0
+Q70|Who was the leader of the Nepali Congress during the 2006 Jana Andolan II?|Girija Prasad Koirala|Sher Bahadur Deuba|Pushpa Kamal Dahal|Baburam Bhattarai|0
+Q71|Which river marks the border between Nepal and India?|Mahakali|Koshi|Bagmati|Gandak|0
+Q72|When was the first women’s suffrage granted in Nepal?|1951|1990|2007|1962|0
+Q73|Which was the first Nepali-language newspaper?|Gorkhapatra|The Rising Nepal|Kantipur|Samachar Darpan|3
+Q74|Who was the founder of Nepal’s first modern school?|Jung Bahadur Rana|King Tribhuvan|Bhimsen Thapa|Prime Minister Ranodip Singh Kunwar|0
+Q75|Which Nepali city is known as the “City of Festivals”?|Kathmandu|Bhaktapur|Patan|Pokhara|1
+Q76|Which political party led the first democratic government of Nepal in 1959?|Nepali Congress|Rastriya Prajatantra Party|CPN-UML|Maoist Centre|0
+Q77|What was the name of the first constitution drafted by King Mahendra?|1962 Constitution|1951 Constitution|1990 Constitution|2007 Interim Constitution|0
+Q78|Who was the first woman to become a member of the Nepali parliament?|Sahana Pradhan|Onsari Gharti|Anuradha Koirala|Hisila Yami|0
+Q79|Which year did Nepal experience a devastating earthquake, killing thousands?|2015|1934|1988|2001|0
+Q80|Who was the first Nepali to climb Mount Everest?|Tenzing Norgay|Ang Rita Sherpa|Phurba Tashi|Apa Sherpa|0
+Q81|Which ethnic group is indigenous to the Kathmandu Valley?|Newar|Tamang|Sherpa|Magar|0
+Q82|Who wrote the national anthem of Nepal?|Pradeep Kumar Rai (Byakul Maila)|Motiram Bhatta|Laxmi Prasad Devkota|Bhanubhakta Acharya|0
+Q83|When was the Maoist insurgency officially ended?|2006|2001|2010|1996|0
+Q84|Which party did Pushpa Kamal Dahal (Prachanda) lead?|Communist Party of Nepal (Maoist)|Nepali Congress|CPN-UML|Rastriya Prajatantra Party|0
+Q85|Who was the last Rana Prime Minister of Nepal?|Mohan Shumsher Jang Bahadur Rana|Chandra Shumsher Jang Bahadur Rana|Jung Bahadur Rana|Bir Shumsher Jang Bahadur Rana|0
+Q86|What year was the Muluki Ain (civil code) revised in Nepal?|1963|1854|1990|1951|0
+Q87|Who was the first Nepali woman to summit Mount Everest?|Pemba Doma Sherpa|Pasang Lhamu Sherpa|Dawa Yangzum Sherpa|Lhakpa Sherpa|1
+Q88|What was the main purpose of the Panchayat system in Nepal?|To establish party-less politics|To promote democracy|To end monarchy|To start federalism|0
+Q89|Which king of Nepal declared Nepal a Hindu Kingdom?|King Mahendra|King Tribhuvan|King Birendra|King Gyanendra|0
+Q90|Who was the leader of the Nepali Congress during the 1990 Jana Andolan?|Ganesh Man Singh|B.P. Koirala|Pushpa Kamal Dahal|Sher Bahadur Deuba|0
+Q91|Which city is the largest in Nepal by population?|Kathmandu|Pokhara|Biratnagar|Lalitpur|0
+Q92|When did Nepal officially become a federal republic?|2008|1990|2015|2007|0
+Q93|Who was the first governor of Nepal’s central bank?|Surya Bahadur Thapa|Ganesh Raj Sharma|Bishnu Prasad Paudel|Khadga Prasad Oli|1
+Q94|Which Nepali festival celebrates the New Year?|Bisket Jatra|Dashain|Tihar|Maghe Sankranti|0
+Q95|Who was the first Nepali woman to serve as a Supreme Court justice?|Sushila Karki|Anita Devi|Bishnu Maya Pariyar|Gita Pokharel|0
+Q96|What year was the first Constituent Assembly election held in Nepal?|2008|1990|2013|2017|0
+Q97|Which river is considered the holiest in Nepal?|Bagmati River|Karnali River|Gandak River|Koshi River|0
+Q98|Who was the first Nepali astronaut candidate?|None|Bidhya Devi Bhandari|Pushpa Kamal Dahal|Siddhartha Gautam|0
+Q99|Which Nepalese poet is known as the “Adikavi” (First Poet)?|Bhanubhakta Acharya|Laxmi Prasad Devkota|Madhav Prasad Ghimire|Motiram Bhatta|0
+Q100|Who was the first female Chief Minister in Nepal?|Astalaxmi Shakya|Onsari Gharti|Anuradha Koirala|Hisila Yami|0

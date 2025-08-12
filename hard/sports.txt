@@ -1,0 +1,25 @@
+Q101|Which country has won the most FIFA World Cups?|Brazil|Germany|Italy|Argentina|0
+Q102|Who holds the record for most Olympic gold medals?|Michael Phelps|Usain Bolt|Larisa Latynina|Mark Spitz|0
+Q103|In which year was the first modern Olympic Games held?|1896|1900|1888|1924|0
+Q104|Which tennis player has the most Grand Slam singles titles?|Margaret Court|Serena Williams|Roger Federer|Rafael Nadal|0
+Q105|Who was the first athlete to run a sub-10-second 100m sprint?|Jim Hines|Usain Bolt|Carl Lewis|Jesse Owens|0
+Q106|Which country hosted the first FIFA Women’s World Cup?|China|USA|Norway|Sweden|0
+Q107|What is the maximum break in a game of snooker?|147|155|160|142|0
+Q108|Which cricketer scored the fastest double century in ODIs?|Sachin Tendulkar|Virender Sehwag|Chris Gayle|Martin Guptill|0
+Q109|Who holds the record for most goals in a single World Cup tournament?|Just Fontaine|Miroslav Klose|Ronaldo Nazário|Gerd Müller|0
+Q110|Which country won the first Rugby World Cup?|New Zealand|South Africa|England|Australia|0
+Q111|Who has the most Formula 1 World Championship titles?|Michael Schumacher|Lewis Hamilton|Sebastian Vettel|Ayrton Senna|0
+Q112|Which NBA player holds the record for most career points?|Kareem Abdul-Jabbar|Michael Jordan|LeBron James|Wilt Chamberlain|0
+Q113|What is the length of an Olympic swimming pool?|50 meters|25 meters|100 meters|75 meters|0
+Q114|Which country has won the most Tour de France titles?|France|Belgium|Spain|Italy|0
+Q115|Who won the first ever Cricket World Cup?|West Indies|Australia|England|India|0
+Q116|Which boxer was known as “The Greatest” and “The People’s Champion”?|Muhammad Ali|Mike Tyson|Joe Frazier|George Foreman|0
+Q117|What is the term for a perfect score in ten-pin bowling?|300|250|200|350|0
+Q118|Who was the youngest player to win a FIFA World Cup?|Pelé|Diego Maradona|Lionel Messi|Zinedine Zidane|0
+Q119|Which golfer holds the record for most major championships?|Jack Nicklaus|Tiger Woods|Arnold Palmer|Ben Hogan|0
+Q120|Who holds the record for the most home runs in MLB history?|Barry Bonds|Hank Aaron|Babe Ruth|Alex Rodriguez|0
+Q121|In which sport is the Davis Cup contested?|Tennis|Cricket|Rugby|Badminton|0
+Q122|Which country invented the sport of badminton?|India|China|England|Malaysia|0
+Q123|What year was the first Super Bowl played?|1967|1959|1972|1960|0
+Q124|Who was the first woman to win an Olympic gold medal in boxing?|Nicola Adams|Claressa Shields|Mary Kom|Katie Taylor|0
+Q125|Which team has won the most UEFA Champions League titles?|Real Madrid|AC Milan|Liverpool|Bayern Munich|0

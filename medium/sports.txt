@@ -1,0 +1,50 @@
+Q51|Which country won the first FIFA Women’s World Cup?|USA|Germany|Norway|Brazil|0
+Q52|Who holds the record for most goals in a single FIFA World Cup?|Just Fontaine|Pele|Miroslav Klose|Ronaldo Nazário|0
+Q53|What’s the standard weight of a cricket ball in grams?|156|163|145|150|0
+Q54|In which year did Roger Federer win his first Wimbledon title?|2001|2003|2005|2007|1
+Q55|Which country has won the most Rugby World Cups?|New Zealand|Australia|South Africa|England|0
+Q56|How many minutes is a standard volleyball match?|60|45|30|90|0
+Q57|Who is the NBA’s all-time leading scorer?|Kareem Abdul-Jabbar|Michael Jordan|LeBron James|Kobe Bryant|0
+Q58|What’s the length of an Olympic swimming pool in meters?|50|25|100|75|0
+Q59|Which country hosted the 1992 Summer Olympics?|Spain|USA|China|Australia|0
+Q60|Who won the Ballon d’Or in 2020?|No award|Lionel Messi|Cristiano Ronaldo|Robert Lewandowski|0
+Q61|Which country is known as “All Blacks” in rugby?|Australia|New Zealand|South Africa|England|1
+Q62|Who is known as the “Fastest Man Alive”?|Usain Bolt|Carl Lewis|Yohan Blake|Justin Gatlin|0
+Q63|Which player has the record for most assists in NBA history?|John Stockton|Magic Johnson|Steve Nash|Jason Kidd|0
+Q64|What’s the maximum number of players on a soccer team on the field?|11|10|9|12|0
+Q65|In which sport would you perform a “slam dunk”?|Basketball|Volleyball|Tennis|Football|0
+Q66|Who won the men’s singles at Wimbledon 2019?|Novak Djokovic|Roger Federer|Rafael Nadal|Andy Murray|0
+Q67|How long is an NFL football field in yards?|100|120|110|90|1
+Q68|Which country has the most Olympic gold medals in history?|USA|Russia|China|Germany|0
+Q69|What’s the term for a score of zero in tennis?|Love|Nil|Zero|Duck|0
+Q70|Who is the all-time top scorer in NBA?|Kareem Abdul-Jabbar|Michael Jordan|LeBron James|Kobe Bryant|0
+Q71|Which sport is known for the “Heisman Trophy”?|Football|Basketball|Baseball|Hockey|0
+Q72|Which boxer was known as “The Greatest”?|Muhammad Ali|Mike Tyson|Floyd Mayweather|Joe Frazier|0
+Q73|Which country won the 2019 Cricket World Cup?|England|India|Australia|New Zealand|0
+Q74|What is a “hat-trick” in cricket?|3 wickets in 3 balls|3 sixes in 3 balls|3 catches|3 fours|0
+Q75|Who holds the record for most goals in NHL?|Wayne Gretzky|Mario Lemieux|Bobby Orr|Gordie Howe|0
+Q76|Which city hosted the 2008 Summer Olympics?|Beijing|Athens|Sydney|London|0
+Q77|Which sport uses a “puck”?|Ice Hockey|Field Hockey|Lacrosse|Curling|0
+Q78|How many players are on a soccer team’s bench (substitutes) in FIFA matches?|7|5|9|11|0
+Q79|Which country is known for the “Matildas” women’s soccer team?|USA|Australia|England|Canada|1
+Q80|Who won the most Tour de France titles?|Jacques Anquetil|Eddy Merckx|Bernard Hinault|Miguel Indurain|1
+Q81|What’s the duration of a professional boxing round in minutes?|3|5|4|2|0
+Q82|Which country won the first Cricket World Cup in 1975?|West Indies|England|Australia|India|0
+Q83|How many players are there in a water polo team in the water?|7|6|5|8|0
+Q84|Who is called “The King of Football”?|Pelé|Maradona|Messi|Ronaldo|0
+Q85|Which sport has the “Stanley Cup”?|Ice Hockey|Baseball|Basketball|Football|0
+Q86|Which country is the birthplace of judo?|Japan|China|Korea|Thailand|0
+Q87|What’s the length of a marathon in miles?|26.2|24|25.5|27|0
+Q88|Who won the men’s singles gold at the 2016 Olympics in tennis?|Andy Murray|Novak Djokovic|Roger Federer|Rafael Nadal|0
+Q89|How many holes are played in a standard round of golf?|18|9|12|15|0
+Q90|Which team won the UEFA Champions League in 2020?|Bayern Munich|Liverpool|Real Madrid|Barcelona|0
+Q91|Who holds the record for fastest goal in FIFA World Cup history?|Hakan Şükür|Pele|Miroslav Klose|Ronaldo Nazário|0
+Q92|Which sport is known as “the sport of kings”?|Polo|Horse Racing|Cricket|Tennis|0
+Q93|Which country hosted the 2014 FIFA World Cup?|Brazil|Germany|Russia|South Africa|0
+Q94|What is the term for a score of three under par in golf?|Albatross|Eagle|Birdie|Bogey|0
+Q95|Which NFL team has won the most Super Bowls?|Pittsburgh Steelers|New England Patriots|Dallas Cowboys|San Francisco 49ers|1
+Q96|Which country won the 2021 Copa America?|Argentina|Brazil|Chile|Uruguay|0
+Q97|Who won the men’s 100m sprint at the 2012 Olympics?|Usain Bolt|Yohan Blake|Justin Gatlin|Tyson Gay|0
+Q98|Which country hosts the “Ashes” cricket series?|England and Australia|India and Pakistan|South Africa and New Zealand|West Indies and Sri Lanka|0
+Q99|What is the name of the trophy awarded to the winner of the NBA Finals?|Larry O’Brien Trophy|Bill Russell Trophy|Kareem Trophy|Michael Jordan Trophy|0
+Q100|Which athlete is nicknamed “Air Jordan”?|Michael Jordan|LeBron James|Kobe Bryant|Kevin Durant|0

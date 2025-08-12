@@ -1,0 +1,50 @@
+Q1|Which country won FIFA 2022?|Argentina|France|Croatia|Morocco|0
+Q2|Nepal's national sport?|Cricket|Volleyball|Dandi Biyo|Football|2
+Q3|Olympics 2024 host?|Paris|Tokyo|Los Angeles|Beijing|0
+Q4|Which sport uses the term 'love'?|Cricket|Tennis|Hockey|Football|1
+Q5|Who is known as 'The God of Cricket'?|Virat Kohli|Ricky Ponting|Sachin Tendulkar|Brian Lara|2
+Q6|What is the length of a cricket pitch in meters?|18.44|20.12|22.56|21.00|0
+Q7|Which country hosted the 2016 Summer Olympics?|China|Brazil|UK|Japan|1
+Q8|First country to win FIFA World Cup?|Uruguay|Italy|Brazil|Germany|0
+Q9|Number of players in a baseball team?|9|11|7|10|0
+Q10|Who holds the record for most Olympic gold medals?|Usain Bolt|Michael Phelps|Larisa Latynina|Mark Spitz|1
+Q11|In which year did India win its first Cricket World Cup?|1983|1975|2011|2007|0
+Q12|Which sport awards the Davis Cup?|Badminton|Tennis|Table Tennis|Squash|1
+Q13|Maximum break in snooker?|137|147|155|160|1
+Q14|Which team won the first IPL season?|CSK|KKR|RR|MI|2
+Q15|Which female tennis player has won the most Grand Slam singles titles?|Serena Williams|Steffi Graf|Margaret Court|Martina Navratilova|2
+Q16|Which country has won the most FIFA World Cups?|Italy|Germany|Brazil|Argentina|2
+Q17|The term 'albatross' is used in which sport?|Golf|Badminton|Polo|Swimming|0
+Q18|Where were the first modern Olympics held in 1896?|Paris|Athens|London|Rome|1
+Q19|What is the diameter of a basketball hoop in inches?|18|20|16|22|0
+Q20|Which sport is played at Wimbledon?|Table Tennis|Badminton|Tennis|Squash|2
+Q21|Who scored the fastest century in ODI cricket?|Shahid Afridi|AB de Villiers|Corey Anderson|Chris Gayle|1
+Q22|Which team won Euro 2020?|Italy|England|Spain|Portugal|0
+Q23|The Ryder Cup is associated with which sport?|Tennis|Golf|Rowing|Cricket|1
+Q24|Which cricketer is called 'The Wall'?|Rahul Dravid|Sunil Gavaskar|Jacques Kallis|Ricky Ponting|0
+Q25|Which sport uses a 'shuttlecock'?|Badminton|Squash|Table Tennis|Tennis|0
+Q26|Which country invented ice hockey?|USA|Canada|Russia|Sweden|1
+Q27|What is the highest possible break in snooker without fouls?|147|155|137|160|0
+Q28|What is the national game of Japan?|Sumo Wrestling|Karate|Judo|Kendo|0
+Q29|In which sport is the term 'googly' used?|Baseball|Cricket|Football|Hockey|1
+Q30|Which player has the most goals in FIFA World Cup history?|Miroslav Klose|Ronaldo Nazário|Pele|Lionel Messi|0
+Q31|The Stanley Cup is awarded in which sport?|Baseball|Ice Hockey|Basketball|Football|1
+Q32|Which is the only country to play in every FIFA World Cup?|Brazil|Germany|Argentina|Italy|0
+Q33|Who won the 2023 Cricket World Cup?|India|Australia|England|New Zealand|1
+Q34|What is the regulation length of a football match (without extra time)?|80 min|90 min|100 min|120 min|1
+Q35|The Ashes is played between which two countries?|England & Australia|India & Pakistan|Australia & New Zealand|England & South Africa|0
+Q36|What is the height of a basketball hoop in feet?|10|12|9|11|0
+Q37|Which athlete is nicknamed 'Lightning Bolt'?|Carl Lewis|Usain Bolt|Yohan Blake|Justin Gatlin|1
+Q38|What is the national game of Canada?|Hockey|Lacrosse|Baseball|Curling|1
+Q39|Which country hosted the 2018 FIFA World Cup?|Russia|Brazil|Germany|Qatar|0
+Q40|How many players are in a rugby union team?|11|13|15|9|2
+Q41|What is the maximum score in a single frame of 10-pin bowling?|300|200|250|350|0
+Q42|What is the distance of a marathon in kilometers?|40|41.195|42.195|43|2
+Q43|In which sport is the America’s Cup awarded?|Sailing|Rowing|Swimming|Surfing|0
+Q44|Which team won the first T20 World Cup in 2007?|India|Pakistan|Sri Lanka|Australia|0
+Q45|Which sport has terms like 'checkmate' and 'en passant'?|Chess|Polo|Carrom|Darts|0
+Q46|What is the color of the jersey worn by the leader in the Tour de France?|Red|Yellow|Green|White|1
+Q47|What is the standard number of holes in a round of golf?|9|12|18|21|2
+Q48|Which sport is played on the largest pitch area?|Football|Cricket|Polo|Rugby|2
+Q49|Which team won the NBA Championship in 2023?|Miami Heat|Denver Nuggets|Golden State Warriors|Boston Celtics|1
+Q50|The Ballon d'Or is awarded for which sport?|Tennis|Football|Hockey|Basketball|1

@@ -1,0 +1,25 @@
+Q101|What is Schrödinger's cat thought experiment about?|Quantum superposition|Evolution|Relativity|Thermodynamics|0
+Q102|Which particle mediates the strong nuclear force?|Gluon|Photon|Electron|Neutrino|0
+Q103|What is the Heisenberg Uncertainty Principle about?|Limits precision of position and momentum|Energy conservation|Speed of light|Gravitational waves|0
+Q104|Which technology allows for real-time 3D mapping of environments?|Lidar|Radar|Sonar|GPS|0
+Q105|What is the main difference between classical and quantum computing?|Use of qubits|Speed|Size|Energy consumption|0
+Q106|Who developed the first successful polio vaccine?|Jonas Salk|Louis Pasteur|Alexander Fleming|Edward Jenner|0
+Q107|What is graphene?|A single layer of carbon atoms|A metal alloy|A chemical compound|A type of plastic|0
+Q108|Which gene-editing technology won the Nobel Prize in 2020?|CRISPR-Cas9|ZFN|TALEN|RNAi|0
+Q109|What does the term 'dark matter' refer to?|Invisible matter that exerts gravitational effects|Black holes|Antimatter|Dark energy|0
+Q110|What is the name of the first artificial intelligence that passed the Turing Test?|ELIZA|Deep Blue|Watson|AlphaGo|0
+Q111|What is the principle behind MRI technology?|Magnetic resonance|X-rays|Ultrasound|Radio waves|0
+Q112|Which element has the highest electrical conductivity?|Silver|Copper|Gold|Aluminum|0
+Q113|What is the name of the first spacecraft to land on a comet?|Rosetta|Voyager|Pioneer|Curiosity|0
+Q114|What is a tachyon?|A hypothetical faster-than-light particle|A black hole|A neutron star|A quantum computer|0
+Q115|What is the primary challenge of quantum entanglement?|Maintaining coherence over distance|Energy consumption|Storage|Processing speed|0
+Q116|Who is known as the father of cybernetics?|Norbert Wiener|Alan Turing|Claude Shannon|John von Neumann|0
+Q117|Which technology underpins cryptocurrencies like Bitcoin?|Blockchain|Cloud computing|AI|Big Data|0
+Q118|What is the main function of telomeres?|Protect chromosome ends|Produce proteins|Cell division|Energy production|0
+Q119|What is the significance of the Higgs boson?|Gives particles mass|Controls gravity|Causes radioactivity|Generates energy|0
+Q120|Which programming paradigm uses objects?|Object-oriented programming|Functional programming|Procedural programming|Logical programming|0
+Q121|What is the main principle behind solar panels?|Photovoltaic effect|Thermoelectric effect|Piezoelectric effect|Electromagnetic induction|0
+Q122|Who invented the first programmable computer?|Konrad Zuse|Alan Turing|John Atanasoff|Charles Babbage|0
+Q123|What is a qubit?|Quantum bit|Classical bit|Memory unit|Data packet|0
+Q124|What is the primary cause of the Earth’s magnetic field?|Movement of molten iron in the core|Sun’s radiation|Atmospheric winds|Ocean currents|0
+Q125|Which algorithm is used in AI for pattern recognition?|Neural networks|Linear regression|Decision trees|Support vector machines|0

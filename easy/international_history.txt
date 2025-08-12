@@ -1,0 +1,50 @@
+Q1|Who was the first President of the United States?|George Washington|Abraham Lincoln|John Adams|Thomas Jefferson|0
+Q2|Which ancient civilization built the pyramids?|Egyptians|Romans|Greeks|Chinese|0
+Q3|Which war ended in 1945?|World War II|World War I|Cold War|Vietnam War|0
+Q4|Who discovered America in 1492?|Christopher Columbus|Vasco da Gama|Ferdinand Magellan|Marco Polo|0
+Q5|Where did the Renaissance begin?|Italy|France|England|Germany|0
+Q6|What wall fell in 1989, symbolizing the end of the Cold War?|Berlin Wall|Great Wall of China|Hadrian’s Wall|Wall Street|0
+Q7|Who was the famous queen of ancient Egypt?|Cleopatra|Nefertiti|Isis|Hatshepsut|0
+Q8|Who was the leader of Nazi Germany?|Adolf Hitler|Joseph Stalin|Benito Mussolini|Winston Churchill|0
+Q9|Where was the Declaration of Independence signed?|Philadelphia|New York|Washington D.C.|Boston|0
+Q10|Which empire was ruled by Julius Caesar?|Roman Empire|Greek Empire|Ottoman Empire|Mongol Empire|0
+Q11|Which country started the Industrial Revolution?|Britain|Germany|USA|France|0
+Q12|Who led India to independence using non-violence?|Mahatma Gandhi|Nehru|Subhas Chandra Bose|Indira Gandhi|0
+Q13|What ship sank in 1912 after hitting an iceberg?|Titanic|Lusitania|Mayflower|Queen Mary|0
+Q14|Which explorer first circumnavigated the globe?|Ferdinand Magellan|Columbus|Marco Polo|James Cook|0
+Q15|Who was the British Prime Minister during WWII?|Winston Churchill|Neville Chamberlain|Margaret Thatcher|Clement Attlee|0
+Q16|What was the Cold War mainly between?|USA and USSR|China and Japan|Germany and France|India and Pakistan|0
+Q17|Which U.S. President abolished slavery?|Abraham Lincoln|George Washington|Franklin Roosevelt|John F. Kennedy|0
+Q18|Which revolution began in 1789?|French Revolution|Russian Revolution|American Revolution|Industrial Revolution|0
+Q19|Which wall symbolized the divide between East and West Germany?|Berlin Wall|Great Wall of China|Iron Curtain|Peace Wall|0
+Q20|What year did World War I begin?|1914|1918|1939|1945|0
+Q21|Who was the famous civil rights leader in the USA during the 1960s?|Martin Luther King Jr.|Malcolm X|Rosa Parks|Frederick Douglass|0
+Q22|What was the main language of the Roman Empire?|Latin|Greek|English|French|0
+Q23|Who was the first man to walk on the moon?|Neil Armstrong|Buzz Aldrin|Yuri Gagarin|Michael Collins|0
+Q24|Which city was the capital of the Byzantine Empire?|Constantinople|Rome|Athens|Alexandria|0
+Q25|What empire was ruled by Genghis Khan?|Mongol Empire|Ottoman Empire|Roman Empire|Persian Empire|0
+Q26|Who wrote the Communist Manifesto?|Karl Marx|Vladimir Lenin|Joseph Stalin|Friedrich Engels|0
+Q27|What event started World War I?|Assassination of Archduke Franz Ferdinand|Treaty of Versailles|Invasion of Poland|Bombing of Pearl Harbor|0
+Q28|Which country was split into North and South after WWII?|Korea|Vietnam|Germany|China|0
+Q29|What was the primary cause of the American Civil War?|Slavery|Taxes|Territory Disputes|Religion|0
+Q30|Who was the Egyptian god of the afterlife?|Osiris|Ra|Anubis|Horus|0
+Q31|Which war was fought between the North and South regions in the United States?|Civil War|World War I|Revolutionary War|War of 1812|0
+Q32|Who was the first female Prime Minister of the United Kingdom?|Margaret Thatcher|Theresa May|Angela Merkel|Indira Gandhi|0
+Q33|Which ancient civilization invented democracy?|Ancient Greece|Ancient Rome|Ancient Egypt|Mesopotamia|0
+Q34|Who was known as the “Maid of Orleans”?|Joan of Arc|Cleopatra|Queen Victoria|Elizabeth I|0
+Q35|What was the main crop grown in ancient Mesopotamia?|Barley|Wheat|Rice|Corn|0
+Q36|Where was the Titanic built?|United Kingdom|USA|Germany|France|0
+Q37|Who was the leader of the Soviet Union during WWII?|Joseph Stalin|Vladimir Lenin|Nikita Khrushchev|Leon Trotsky|0
+Q38|What was the name of the ship Charles Darwin sailed on?|HMS Beagle|Santa Maria|Mayflower|Endeavour|0
+Q39|Which battle is considered the turning point in the American Revolutionary War?|Battle of Saratoga|Battle of Yorktown|Battle of Bunker Hill|Battle of Lexington|0
+Q40|What was the main religion of the Roman Empire before Christianity?|Roman Paganism|Christianity|Judaism|Islam|0
+Q41|Who painted the Mona Lisa?|Leonardo da Vinci|Michelangelo|Raphael|Donatello|0
+Q42|What was the primary reason for the fall of the Roman Empire?|Barbarian Invasions|Economic Collapse|Natural Disasters|Plague|0
+Q43|Which empire built the Great Wall of China?|Qin Dynasty|Han Dynasty|Ming Dynasty|Tang Dynasty|0
+Q44|Who was the first female ruler of England?|Queen Elizabeth I|Queen Victoria|Mary I|Anne|0
+Q45|What was the name of the treaty that ended World War I?|Treaty of Versailles|Treaty of Paris|Treaty of Tordesillas|Treaty of Ghent|0
+Q46|Who was the founder of Buddhism?|Siddhartha Gautama|Confucius|Laozi|Zoroaster|0
+Q47|Which event sparked the start of World War II?|Invasion of Poland|Attack on Pearl Harbor|Battle of Stalingrad|D-Day|0
+Q48|Who was the last Emperor of Russia?|Nicholas II|Peter the Great|Ivan the Terrible|Alexander II|0
+Q49|Which empire was famous for its road system in South America?|Inca Empire|Aztec Empire|Maya Empire|Olmec Empire|0
+Q50|What year did the Berlin Wall fall?|1989|1991|1987|1990|0

@@ -1,0 +1,50 @@
+Q51|Which country recently signed a historic peace deal in 2024 to end a decade-long conflict?|Ethiopia|Sudan|Colombia|Afghanistan|0
+Q52|What is the name of the treaty aiming to regulate AI development globally?|Global AI Accord|AI Safety Pact|International AI Treaty|Tech Future Treaty|0
+Q53|Who won the 2024 Pulitzer Prize for Fiction?|Colson Whitehead|Margaret Atwood|Kazuo Ishiguro|Sally Rooney|0
+Q54|Which country is leading the race to develop nuclear fusion technology?|China|USA|South Korea|Russia|0
+Q55|Which African country recently discovered a massive oil reserve in 2024?|Uganda|Nigeria|Angola|Kenya|0
+Q56|What is the name of the UN initiative to tackle ocean pollution?|Clean Seas|Blue Planet|Ocean Shield|Marine Rescue|0
+Q57|Which country implemented the world's first carbon tax in 2024?|Sweden|Norway|Canada|Germany|0
+Q58|Who is the head of the International Monetary Fund (IMF) in 2025?|Kristalina Georgieva|Christine Lagarde|David Malpass|Ngozi Okonjo-Iweala|0
+Q59|Which country faced a major volcanic eruption in 2024?|Indonesia|Japan|Italy|Iceland|0
+Q60|What is the name of the space telescope launched in 2021 succeeding Hubble?|James Webb Space Telescope|Chandra X-ray|Spitzer|Kepler|0
+Q61|Which country is the largest exporter of rare earth minerals?|China|Australia|USA|Russia|0
+Q62|Who won the 2024 Booker Prize?|Geoffrey Hill|Anna Burns|Richard Powers|Kirstin Valdez Quade|0
+Q63|Which country is pioneering the use of green hydrogen for energy?|Australia|Germany|Japan|South Korea|0
+Q64|What global event caused a worldwide chip shortage starting in 2020?|COVID-19 Pandemic|Trade War|Natural Disasters|Cyberattacks|0
+Q65|Which Middle Eastern country normalized relations with Israel in 2024?|Saudi Arabia|UAE|Jordan|Bahrain|0
+Q66|Which country experienced the highest inflation rate in 2024?|Argentina|Turkey|Venezuela|Zimbabwe|0
+Q67|What is the name of the peacekeeping force of the United Nations?|UN Peacekeepers|Blue Helmets|Green Berets|NATO Forces|0
+Q68|Which country banned single-use plastic bags in 2024?|Kenya|India|Canada|France|0
+Q69|Which country has the largest offshore wind farm as of 2025?|UK|Denmark|Netherlands|Germany|0
+Q70|Who is the current head of WHO (World Health Organization)?|Tedros Adhanom Ghebreyesus|Margaret Chan|Gro Harlem Brundtland|Lee Jong-wook|0
+Q71|Which country launched the Chandrayaan-3 lunar mission?|India|China|Japan|USA|0
+Q72|What is the name of the cryptocurrency that lost major value in 2024?|Bitcoin|Ethereum|Dogecoin|Tether|0
+Q73|Which country is leading the global electric vehicle market in 2025?|China|USA|Germany|Japan|0
+Q74|What is the main focus of the Paris Agreement?|Reduce greenhouse gas emissions|Promote global trade|Stop deforestation|End poverty|0
+Q75|Which country became the first to abolish fossil fuel subsidies in 2024?|Norway|Denmark|Sweden|Finland|0
+Q76|Who won the 2024 Grammy for Album of the Year?|Taylor Swift|Beyoncé|Adele|The Weeknd|0
+Q77|Which country leads the world in solar power capacity?|China|USA|India|Germany|0
+Q78|What is the name of the AI developed by OpenAI launched in 2024?|GPT-5|ChatGPT-4|DALL·E 3|Bard|0
+Q79|Which country recently joined the BRICS group in 2024?|Argentina|Saudi Arabia|Iran|Mexico|0
+Q80|Which city hosted the 2024 Summer Paralympics?|Paris|Tokyo|Beijing|Rio de Janeiro|0
+Q81|Who is the current president of France (2025)?|Emmanuel Macron|Marine Le Pen|François Hollande|Nicolas Sarkozy|0
+Q82|Which country experienced a major cyberattack on its power grid in 2024?|USA|Ukraine|Russia|China|0
+Q83|What is the focus of the Sustainable Development Goals (SDGs)?|Global development|Trade agreements|Space exploration|Military cooperation|0
+Q84|Which country became the first to implement universal basic income in 2024?|Finland|Canada|Brazil|South Korea|0
+Q85|Who is the CEO of Twitter in 2025?|Elon Musk|Jack Dorsey|Parag Agrawal|Mark Zuckerberg|0
+Q86|Which country won the 2023 Rugby World Cup?|South Africa|New Zealand|England|Australia|0
+Q87|Which country leads in lithium production critical for batteries?|Australia|Chile|Argentina|China|0
+Q88|What is the name of the initiative to plant one trillion trees globally?|Trillion Tree Campaign|Green Earth Initiative|Forest Future Project|Global Planting Plan|0
+Q89|Which country experienced a devastating earthquake in 2024?|Turkey|Japan|Mexico|Nepal|0
+Q90|Who is the current Prime Minister of Canada?|Justin Trudeau|Stephen Harper|Trudeau Sr.|Jagmeet Singh|0
+Q91|Which country leads the world in coffee exports?|Brazil|Vietnam|Colombia|Ethiopia|0
+Q92|What major tech company faced antitrust lawsuits in 2024?|Google|Facebook|Amazon|Apple|0
+Q93|Which country recently developed the first commercial nuclear fusion reactor?|South Korea|USA|China|Russia|0
+Q94|Which country is home to the headquarters of the International Criminal Court?|Netherlands|Belgium|France|Germany|0
+Q95|Which city is the financial hub of the UK?|London|Manchester|Birmingham|Edinburgh|0
+Q96|Who won the 2024 Nobel Prize in Literature?|Annie Ernaux|Haruki Murakami|Margaret Atwood|Olga Tokarczuk|0
+Q97|Which country recently launched a Mars rover mission?|UAE|China|USA|India|0
+Q98|What is the name of the global health crisis declared in 2020?|COVID-19 Pandemic|SARS Outbreak|MERS Crisis|Ebola Epidemic|0
+Q99|Which country is the largest producer of cobalt used in batteries?|DR Congo|Australia|Russia|Canada|0
+Q100|Who is the head of the European Central Bank?|Christine Lagarde|Mario Draghi|Jean-Claude Trichet|Mark Carney|0

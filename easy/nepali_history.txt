@@ -1,0 +1,50 @@
+Q1|Who was the first King of unified Nepal?|Prithvi Narayan Shah|Mahendra Shah|Tribhuvan|Bhimsen Thapa|0
+Q2|Who is known as the ‘Iron Man’ of Nepal?|Bhimsen Thapa|Jung Bahadur Rana|Krishna Sen|King Mahendra|0
+Q3|When was Nepal declared a Federal Democratic Republic?|2008|2006|2007|2010|0
+Q4|Which treaty ended the Anglo-Nepalese War?|Sugauli Treaty|Gorkha Treaty|Kosi Treaty|Tanakpur Treaty|0
+Q5|Who introduced the Rana regime in Nepal?|Jung Bahadur Rana|Chandra Shumsher|Bir Shumsher|Padma Shumsher|0
+Q6|Which king abolished the Rana rule?|King Tribhuvan|King Mahendra|King Birendra|King Gyanendra|0
+Q7|When did the People's Movement I (Jana Andolan I) take place?|1990|1980|2006|1960|0
+Q8|Who was the first female Prime Minister of Nepal?|There hasn't been one|Sahana Pradhan|Onsari Gharti|Hisila Yami|0
+Q9|Which dynasty ruled before the Shahs in Kathmandu Valley?|Malla Dynasty|Licchavi Dynasty|Rana Dynasty|Thakuri Dynasty|0
+Q10|Who was the last King of Nepal?|Gyanendra Shah|Birendra Shah|Mahendra Shah|Tribhuvan Shah|0
+Q11|What was the name of Nepal's first elected Prime Minister?|B.P. Koirala|Matrika Prasad Koirala|Surya Bahadur Thapa|Krishna Prasad Bhattarai|0
+Q12|When was democracy first introduced in Nepal?|1951|1947|1960|1990|0
+Q13|What was Nepal's political system before 2008?|Monarchy|Republic|Federalism|Dictatorship|0
+Q14|Which king implemented the Panchayat system?|King Mahendra|King Tribhuvan|King Birendra|King Gyanendra|0
+Q15|Who unified Nepal?|Prithvi Narayan Shah|Jung Bahadur Rana|Bhimsen Thapa|Amar Singh Thapa|0
+Q16|In which year was the Sugauli Treaty signed?|1815|1769|1947|2001|0
+Q17|Which king of Nepal was killed in the Royal Massacre of 2001?|King Birendra|King Gyanendra|King Mahendra|King Tribhuvan|0
+Q18|Where was Prithvi Narayan Shah born?|Gorkha|Kathmandu|Bhaktapur|Pokhara|0
+Q19|Who was the Prime Minister during the Sugauli Treaty?|Bhimsen Thapa|Jung Bahadur Rana|B.P. Koirala|Chandra Shumsher|0
+Q20|Which event marked the end of monarchy in Nepal?|Jana Andolan II|Royal Massacre|People’s Movement I|Panchayat Movement|0
+Q21|Who was the founder of the Rana dynasty?|Jung Bahadur Rana|Chandra Shumsher|Bhimsen Thapa|Bir Shumsher|0
+Q22|What year did the People’s Movement II (Jana Andolan II) happen?|2006|1990|1989|2010|0
+Q23|Who was the first President of Nepal?|Ram Baran Yadav|Bidhya Devi Bhandari|Pushpa Kamal Dahal|Sher Bahadur Deuba|0
+Q24|Which Nepalese king was known for his modernization efforts?|King Mahendra|King Tribhuvan|King Birendra|King Gyanendra|0
+Q25|What is the capital city of Nepal?|Kathmandu|Pokhara|Lalitpur|Bhaktapur|0
+Q26|Which was the ancient kingdom in the Kathmandu Valley before the Shah dynasty?|Malla Kingdom|Lichhavi Kingdom|Thakuri Kingdom|Kirat Kingdom|0
+Q27|Who wrote the Nepali national anthem?|Pradeep Kumar Rai (Byakul Maila)|Ambika Prasad Upadhyay|Motiram Bhatta|Bhanubhakta Acharya|0
+Q28|When was the first written constitution of Nepal adopted?|1948|1959|1990|2007|1
+Q29|Who led the Gorkhali army during the unification campaign?|Prithvi Narayan Shah|Bhimsen Thapa|Jung Bahadur Rana|King Mahendra|0
+Q30|What is the significance of the Kot Massacre?|Start of Rana rule|End of Rana rule|Start of Shah dynasty|Beginning of democracy|0
+Q31|Which river is considered sacred and important in Nepali history?|Bagmati|Koshi|Gandaki|Karnali|0
+Q32|What is the traditional Nepali festival celebrating the victory of good over evil?|Dashain|Tihar|Holi|Maghe Sankranti|0
+Q33|Which treaty ceded the Terai region to Nepal?|Sugauli Treaty|Treaty of Kathmandu|Treaty of Pokhara|Treaty of Bharatpur|0
+Q34|Who was Nepal’s first woman minister?|Dwarika Devi Thakurani|Sahana Pradhan|Onsari Gharti|Hisila Yami|0
+Q35|When was the Muluki Ain (civil code) first introduced in Nepal?|1854|1920|1962|1990|0
+Q36|Who was the last Prime Minister of the Rana regime?|Mohan Shumsher Jang Bahadur Rana|Chandra Shumsher|Jung Bahadur Rana|Bir Shumsher|0
+Q37|Which dynasty ruled Nepal before the Shah dynasty?|Malla Dynasty|Licchavi Dynasty|Thakuri Dynasty|Rana Dynasty|0
+Q38|What is the famous palace of the Shah kings in Kathmandu called?|Hanuman Dhoka|Patan Durbar|Bhaktapur Durbar|Narayanhiti Palace|3
+Q39|Who is the current President of Nepal? (As of 2025)|Bidhya Devi Bhandari|Ram Baran Yadav|Sher Bahadur Deuba|Pushpa Kamal Dahal|0
+Q40|Which political party is B.P. Koirala associated with?|Nepali Congress|CPN-UML|Rastriya Prajatantra Party|Maoist Centre|0
+Q41|Who was the leader of the Maoist insurgency in Nepal?|Pushpa Kamal Dahal (Prachanda)|Baburam Bhattarai|Sher Bahadur Deuba|K.P. Sharma Oli|0
+Q42|When was Nepal’s new constitution promulgated?|2015|2007|1990|2008|0
+Q43|Which mountain fortress did Prithvi Narayan Shah capture to control Kathmandu?|Nuwakot|Sindhuli|Chitwan|Makwanpur|0
+Q44|Who was the Prime Minister of Nepal during the abolition of monarchy?|Girija Prasad Koirala|Sher Bahadur Deuba|Pushpa Kamal Dahal|Baburam Bhattarai|2
+Q45|Which year did Nepal join the United Nations?|1955|1948|1960|1971|0
+Q46|Who was the king of Nepal during World War II?|King Tribhuvan|King Mahendra|King Birendra|King Gyanendra|0
+Q47|What was the main occupation of the Gorkha soldiers?|Army/Military|Agriculture|Trading|Farming|0
+Q48|Which city is known as the “City of Temples” in Nepal?|Kathmandu|Patan|Bhaktapur|Lalitpur|0
+Q49|Which leader played a major role in the abolition of the Rana regime?|King Tribhuvan|Jung Bahadur Rana|Bhimsen Thapa|Prithvi Narayan Shah|0
+Q50|What is the official language of Nepal?|Nepali|Newari|Maithili|Tamang|0

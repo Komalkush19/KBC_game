@@ -1,0 +1,50 @@
+Q1|Who is the current President of the United States (2025)?|Joe Biden|Donald Trump|Kamala Harris|Barack Obama|0
+Q2|Which country hosted the 2022 FIFA World Cup?|Qatar|Russia|Brazil|Germany|0
+Q3|What pandemic started in late 2019?|COVID-19|SARS|MERS|Ebola|0
+Q4|Which city is the capital of Nepal?|Kathmandu|Pokhara|Biratnagar|Lalitpur|0
+Q5|Who won the Nobel Peace Prize in 2023?|Narges Mohammadi|Greta Thunberg|Malala Yousafzai|Elon Musk|0
+Q6|What is COP28 focused on?|Climate Change|Economic Growth|Space Exploration|Health|0
+Q7|Which country recently landed a rover on the Moon?|China|USA|India|Russia|0
+Q8|Who is the Prime Minister of India (2025)?|Narendra Modi|Rahul Gandhi|Amit Shah|Manmohan Singh|0
+Q9|Which tech company owns the social media platform TikTok?|ByteDance|Facebook|Google|Twitter|0
+Q10|What currency does Japan use?|Yen|Dollar|Euro|Rupee|0
+Q11|Which country is the largest producer of coffee?|Brazil|Colombia|Vietnam|Ethiopia|0
+Q12|What year did Brexit officially happen?|2020|2016|2018|2019|0
+Q13|Which continent is home to the Sahara Desert?|Africa|Asia|Australia|South America|0
+Q14|Who is known as the CEO of Tesla and SpaceX?|Elon Musk|Jeff Bezos|Bill Gates|Tim Cook|0
+Q15|Which global event was postponed due to COVID-19 in 2020?|Tokyo Olympics|FIFA World Cup|Euro Cup|Wimbledon|0
+Q16|What is the name of the international space station?|ISS|Hubble|Challenger|Discovery|0
+Q17|Which country recently legalized same-sex marriage in 2024?|Chile|USA|Germany|Brazil|0
+Q18|Which city is the headquarters of the United Nations?|New York|Geneva|Paris|Brussels|0
+Q19|What is the official language of Brazil?|Portuguese|Spanish|English|French|0
+Q20|Which country won the 2024 UEFA European Championship?|Germany|France|Italy|Spain|0
+Q21|Which social media app is owned by Meta?|Instagram|Snapchat|TikTok|Twitter|0
+Q22|What is the tallest building in the world as of 2025?|Burj Khalifa|Shanghai Tower|One World Trade Center|Taipei 101|0
+Q23|Who won the 2024 US Presidential Election?|Joe Biden|Donald Trump|Kamala Harris|Ron DeSantis|0
+Q24|Which country is known as the Land of the Rising Sun?|Japan|China|South Korea|Thailand|0
+Q25|Who is the founder of Amazon?|Jeff Bezos|Bill Gates|Elon Musk|Mark Zuckerberg|0
+Q26|Which country is famous for the Great Barrier Reef?|Australia|Canada|USA|South Africa|0
+Q27|What is the capital city of Canada?|Ottawa|Toronto|Vancouver|Montreal|0
+Q28|Which country is the largest in the world by land area?|Russia|Canada|China|USA|0
+Q29|What is the name of the global health organization?|WHO|UNICEF|Red Cross|Doctors Without Borders|0
+Q30|Who is the current Chancellor of Germany (2025)?|Olaf Scholz|Angela Merkel|Frank-Walter Steinmeier|Emmanuel Macron|0
+Q31|Which country is famous for the samba dance?|Brazil|Argentina|Spain|Mexico|0
+Q32|What is the name of the African Union’s headquarters country?|Ethiopia|Kenya|Nigeria|South Africa|0
+Q33|Which country uses the Rupee as currency besides Nepal?|India|Pakistan|Sri Lanka|Bangladesh|0
+Q34|Who is the current Prime Minister of the UK (2025)?|Rishi Sunak|Boris Johnson|Theresa May|David Cameron|0
+Q35|What is the most spoken language worldwide?|Mandarin|English|Spanish|Hindi|0
+Q36|Which country launched the Artemis mission to the Moon?|USA|Russia|China|India|0
+Q37|Who won the 2023 Ballon d'Or?|Lionel Messi|Cristiano Ronaldo|Kylian Mbappé|Neymar|0
+Q38|Which country is home to the Kremlin?|Russia|Ukraine|Poland|Belarus|0
+Q39|What is the capital city of Australia?|Canberra|Sydney|Melbourne|Brisbane|0
+Q40|Which city hosted the 2020 Summer Olympics?|Tokyo|Rio de Janeiro|Paris|Los Angeles|0
+Q41|Which country has the highest population?|China|India|USA|Indonesia|0
+Q42|Who is the Secretary-General of the United Nations (2025)?|António Guterres|Ban Ki-moon|Kofi Annan|Boutros Boutros-Ghali|0
+Q43|Which continent is the smallest by land area?|Australia|Europe|Antarctica|South America|0
+Q44|What is the primary source of power in a nuclear reactor?|Uranium|Coal|Natural Gas|Oil|0
+Q45|Which country is known for its tulip festivals?|Netherlands|Belgium|Denmark|Sweden|0
+Q46|What does NATO stand for?|North Atlantic Treaty Organization|National Air Traffic Office|Nuclear Authority Treaty Org|New Asian Trade Org|0
+Q47|Who is the CEO of Meta (Facebook)?|Mark Zuckerberg|Sundar Pichai|Tim Cook|Elon Musk|0
+Q48|Which country is the birthplace of the Olympic Games?|Greece|Italy|France|Egypt|0
+Q49|What is the capital of South Korea?|Seoul|Busan|Incheon|Daegu|0
+Q50|Which city is known as the Silicon Valley of India?|Bangalore|Mumbai|Hyderabad|Chennai|0

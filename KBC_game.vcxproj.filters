@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Resource Files\easy">
+      <UniqueIdentifier>{d672ad9f-91c2-4a17-8e30-baa1295ed93d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\medium">
+      <UniqueIdentifier>{442fede0-59e9-49c7-a9ee-77c63cdf6f60}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\hard">
+      <UniqueIdentifier>{0d3502d2-4bc3-441d-8747-faf9f95da426}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="x64\Debug\Resource Files\easy\art_music.txt">
+      <Filter>Resource Files\easy</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\easy\current_affairs.txt">
+      <Filter>Resource Files\easy</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\easy\geography.txt">
+      <Filter>Resource Files\easy</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\easy\international_history.txt">
+      <Filter>Resource Files\easy</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\easy\literature.txt">
+      <Filter>Resource Files\easy</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\easy\mythology.txt">
+      <Filter>Resource Files\easy</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\easy\nepali_history.txt">
+      <Filter>Resource Files\easy</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\easy\science_tech.txt">
+      <Filter>Resource Files\easy</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\easy\sports.txt">
+      <Filter>Resource Files\easy</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\medium\art_music.txt">
+      <Filter>Resource Files\medium</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\medium\current_affairs.txt">
+      <Filter>Resource Files\medium</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\medium\geography.txt">
+      <Filter>Resource Files\medium</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\medium\international_history.txt">
+      <Filter>Resource Files\medium</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\medium\literature.txt">
+      <Filter>Resource Files\medium</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\medium\mythology.txt">
+      <Filter>Resource Files\medium</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\medium\nepali_history.txt">
+      <Filter>Resource Files\medium</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\medium\science_tech.txt">
+      <Filter>Resource Files\medium</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\medium\sports.txt">
+      <Filter>Resource Files\medium</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\hard\art_music.txt">
+      <Filter>Resource Files\hard</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\hard\current_affairs.txt">
+      <Filter>Resource Files\hard</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\hard\geography.txt">
+      <Filter>Resource Files\hard</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\hard\international_history.txt">
+      <Filter>Resource Files\hard</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\hard\literature.txt">
+      <Filter>Resource Files\hard</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\hard\mythology.txt">
+      <Filter>Resource Files\hard</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\hard\nepali_history.txt">
+      <Filter>Resource Files\hard</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\hard\science_tech.txt">
+      <Filter>Resource Files\hard</Filter>
+    </Text>
+    <Text Include="x64\Debug\Resource Files\hard\sports.txt">
+      <Filter>Resource Files\hard</Filter>
+    </Text>
+  </ItemGroup>
+</Project>

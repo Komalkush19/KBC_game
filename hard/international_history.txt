@@ -1,0 +1,25 @@
+Q101|Which treaty ended the War of Spanish Succession in 1713?|Treaty of Utrecht|Treaty of Versailles|Treaty of Paris|Treaty of Tordesillas|0
+Q102|Who was the architect of the Congress of Berlin in 1878?|Otto von Bismarck|Kaiser Wilhelm I|Napoleon III|Benjamin Disraeli|0
+Q103|What was the significance of the Edict of Nantes issued in 1598?|Granted religious freedom to French Protestants|Started the French Revolution|Ended the Thirty Years' War|Established the Bourbon monarchy|0
+Q104|Which battle was a decisive turning point in the Napoleonic Wars in 1815?|Battle of Waterloo|Battle of Trafalgar|Battle of Leipzig|Battle of Austerlitz|0
+Q105|Who was the leader of the Taiping Rebellion in China?|Hong Xiuquan|Sun Yat-sen|Zhao Ziyang|Mao Zedong|0
+Q106|Which treaty divided Africa among European powers without African consent?|Berlin Conference Treaty|Treaty of Versailles|Treaty of Paris|Treaty of Ghent|0
+Q107|What was the main goal of the Boxer Rebellion (1899-1901) in China?|Expel foreign influence|Establish communism|Unify China|Overthrow the Qing Dynasty|0
+Q108|Which empire was ruled by Shah Abbas the Great?|Safavid Empire|Mughal Empire|Ottoman Empire|Timurid Empire|0
+Q109|Who was the longest reigning monarch in British history before Queen Elizabeth II?|Queen Victoria|King George III|Queen Anne|King Henry VIII|0
+Q110|What was the primary outcome of the Treaty of Westphalia in 1648?|Ended the Thirty Years' War and established state sovereignty|Started the Thirty Years' War|Established the Holy Roman Empire|Formed the League of Nations|0
+Q111|Which empire fell after the Battle of Manzikert in 1071?|Byzantine Empire|Ottoman Empire|Roman Empire|Persian Empire|0
+Q112|Who was the founder of the Sikh religion?|Guru Nanak|Guru Gobind Singh|Baba Farid|Kabir|0
+Q113|What was the economic policy of mercantilism primarily focused on?|Accumulation of wealth through trade surplus|Free market capitalism|Industrialization|Agricultural self-sufficiency|0
+Q114|Which treaty marked the end of the Russo-Japanese War in 1905?|Treaty of Portsmouth|Treaty of Versailles|Treaty of Tientsin|Treaty of Nanking|0
+Q115|Who was the key figure behind the Italian unification?|Giuseppe Garibaldi|Victor Emmanuel II|Count Cavour|Giuseppe Mazzini|0
+Q116|What was the main cause of the Taiping Rebellion?|Religious and social upheaval|Foreign invasion|Famine|Economic depression|0
+Q117|Who was the Prime Minister of Britain during most of World War I?|David Lloyd George|Winston Churchill|Neville Chamberlain|Stanley Baldwin|0
+Q118|Which empire was ruled by Emperor Justinian I?|Byzantine Empire|Roman Empire|Ottoman Empire|Holy Roman Empire|0
+Q119|What was the primary purpose of the Edict of Milan in 313 AD?|Granted religious tolerance to Christians|Banned paganism|Established Christianity as state religion|Started the Crusades|0
+Q120|Who was the commander of the Confederate Army during the American Civil War?|Robert E. Lee|Ulysses S. Grant|Stonewall Jackson|William Tecumseh Sherman|0
+Q121|Which treaty concluded the First Opium War in 1842?|Treaty of Nanking|Treaty of Tientsin|Treaty of Versailles|Treaty of Paris|0
+Q122|Who was the Russian ruler known for the “Great Reforms” of the 1860s?|Alexander II|Nicholas I|Peter the Great|Ivan IV|0
+Q123|Which city was the capital of the Aztec Empire?|Tenochtitlan|Cuzco|Chichen Itza|Teotihuacan|0
+Q124|What was the main result of the Sepoy Mutiny (Indian Rebellion) of 1857?|End of Mughal rule and start of British Crown rule|Establishment of the Mughal Empire|Start of Indian independence|Beginning of Sikh rule|0
+Q125|Which dynasty ruled China during the construction of the Forbidden City?|Ming Dynasty|Qing Dynasty|Tang Dynasty|Song Dynasty|0

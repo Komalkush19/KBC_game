@@ -1,0 +1,25 @@
+Q101|Who was the primordial Greek deity representing the void?|Chaos|Nyx|Gaia|Uranus|0
+Q102|In Norse mythology, what is the fate of the world called?|Ragnarok|Valhalla|Fimbulwinter|Helheim|0
+Q103|Which Greek titan was punished by being chained to a mountain and having his liver eaten daily?|Prometheus|Cronus|Atlas|Epimetheus|0
+Q104|Who is the Hindu god who took the form of a half-man, half-lion to save the universe?|Narasimha|Varaha|Vamana|Rama|0
+Q105|What is the name of the Greek goddess who is the mother of the Fates?|Themis|Mnemosyne|Clotho|Eris|0
+Q106|In Egyptian mythology, who is the goddess of magic and healing?|Isis|Hathor|Nephthys|Sekhmet|0
+Q107|Which Norse god sacrificed an eye to gain wisdom?|Odin|Thor|Loki|Frey|0
+Q108|Who is the Hindu goddess associated with time, change, and destruction?|Kali|Durga|Parvati|Saraswati|0
+Q109|Which Greek hero was granted invulnerability except for his heel?|Achilles|Perseus|Heracles|Odysseus|0
+Q110|In Roman mythology, who is the god of doorways and transitions?|Janus|Mercury|Saturn|Vulcan|0
+Q111|What is the name of the giant serpent in Hindu mythology that holds up the world?|Shesha|Vritra|Kaliya|Naga|0
+Q112|Which creature in Greek mythology is the mother of monsters, part woman and part snake?|Echidna|Medusa|Siren|Harpy|0
+Q113|Who is the Norse god of thunder and lightning?|Thor|Odin|Loki|Frey|0
+Q114|Which Greek goddess was turned into a spider?|Arachne|Athena|Medusa|Circe|0
+Q115|In Hindu mythology, which god is the preserver of the universe in his fish (Matsya) avatar?|Vishnu|Shiva|Brahma|Indra|0
+Q116|Who is the Greek god of the sun before Apollo was associated with it?|Helios|Hyperion|Cronus|Poseidon|0
+Q117|Which Norse creature gnaws at the roots of Yggdrasil?|Nidhogg|Fenrir|Jormungandr|Surtr|0
+Q118|In Greek mythology, who is the goddess of the dead and queen of the Underworld?|Persephone|Hecate|Nyx|Demeter|0
+Q119|What is the name of the Hindu demon king defeated by Rama?|Ravana|Kumbhakarna|Hiranyakashipu|Vritra|0
+Q120|Which Greek god is known for shaping humans out of clay?|Prometheus|Hephaestus|Zeus|Apollo|0
+Q121|Who is the Norse goddess of the dawn?|Eos|Sol|Dagr|Freya|0
+Q122|In Egyptian mythology, which god is depicted with the head of a falcon?|Horus|Anubis|Ra|Set|0
+Q123|What is the Greek mythological name for the underworld?|Hades|Tartarus|Erebus|Elysium|0
+Q124|Who is the Hindu god of wind and life breath?|Vayu|Agni|Indra|Varuna|0
+Q125|Which Greek titan fathered the sun, moon, and dawn?|Hyperion|Cronus|Oceanus|Coeus|0

@@ -1,0 +1,25 @@
+Q101|Who was the key architect behind Nepal’s 1951 revolution that ended Rana rule?|B.P. Koirala|King Tribhuvan|Ganesh Man Singh|Subarna Shamsher Rana|2
+Q102|Which treaty formally recognized Nepal’s borders with Tibet in the 19th century?|Treaty of Thapathali|Sugauli Treaty|Treaty of Kathmandu|Treaty of Delhi|0
+Q103|Who was the leader of the Nepalese Democratic Movement in 1950?|Ganesh Man Singh|B.P. Koirala|King Tribhuvan|Subarna Shamsher Rana|3
+Q104|In which year was the first Constitution of Nepal promulgated after the abolition of the monarchy?|2015|2007|1990|1951|0
+Q105|Which Nepali Prime Minister initiated the Land Reform Act in the 1960s?|Tulsi Giri|Surya Bahadur Thapa|B.P. Koirala|Matrika Prasad Koirala|1
+Q106|Who was the first Nepali woman to become the Minister of Education?|Sahana Pradhan|Anu Kumari|Bishnu Kumari|Onsari Gharti|0
+Q107|Which insurgency was led by the Communist Party of Nepal (Maoist) starting in 1996?|People’s War|People’s Movement|Jana Andolan|Panchayat Movement|0
+Q108|What year did King Birendra announce the restoration of multiparty democracy in Nepal?|1990|1989|1995|1992|0
+Q109|Who was the first President of Nepal after it became a republic?|Ram Baran Yadav|Bidhya Devi Bhandari|Ganesh Man Singh|Pushpa Kamal Dahal|0
+Q110|Which Nepali ruler established the first modern legal code, the Muluki Ain, in 1854?|Jung Bahadur Rana|Bhimsen Thapa|King Tribhuvan|Chandra Shumsher Rana|0
+Q111|Which event is considered the starting point of Nepal’s Maoist insurgency?|Attack on Holeri Police Post|Jana Andolan II|Royal Massacre|Signing of the Comprehensive Peace Accord|0
+Q112|Who was the Prime Minister of Nepal during the signing of the Comprehensive Peace Accord in 2006?|Girija Prasad Koirala|Sher Bahadur Deuba|Pushpa Kamal Dahal|Baburam Bhattarai|0
+Q113|Which historical figure is known as the “Young Tiger” of Nepal’s democracy movement?|Ganesh Man Singh|B.P. Koirala|Pushpa Kamal Dahal|Baburam Bhattarai|0
+Q114|When was the National Pride Flag of Nepal adopted?|1962|1951|2008|1990|0
+Q115|Who was the longest-reigning king of Nepal?|King Tribhuvan|King Mahendra|King Birendra|King Gyanendra|2
+Q116|Which Nepali politician is credited with founding the Rastriya Prajatantra Party?|Surya Bahadur Thapa|Bishnu Prasad Paudel|K.P. Sharma Oli|Bhim Bahadur Thapa|0
+Q117|Which landmark Nepali document first introduced the idea of a federal state?|Interim Constitution 2007|Constitution of 1990|Muluki Ain|Constitution of 2015|0
+Q118|Who was the first Nepali woman to become the Speaker of the Parliament?|Onsari Gharti|Sushila Karki|Bidhya Devi Bhandari|Anuradha Koirala|0
+Q119|Which year did Nepal join the South Asian Association for Regional Cooperation (SAARC)?|1985|1991|2001|1975|0
+Q120|Who was the Nepali ruler during the Anglo-Nepalese War?|King Rana Bahadur Shah|King Prithvi Narayan Shah|King Tribhuvan|King Mahendra|0
+Q121|What is the significance of the Kot Massacre in Nepal’s history?|Established the Rana regime|Ended the Rana regime|Started the Shah dynasty|Started the Maoist insurgency|0
+Q122|Which Nepali leader played a significant role in negotiating the 12-point agreement in 2005?|Baburam Bhattarai|Pushpa Kamal Dahal|Girija Prasad Koirala|Sher Bahadur Deuba|0
+Q123|Who was the Prime Minister of Nepal during the first successful summit of Mount Everest?|Tanka Prasad Acharya|Matrika Prasad Koirala|B.P. Koirala|Tulsi Giri|0
+Q124|Which Nepali king was assassinated in the Royal Massacre of 2001?|King Birendra|King Gyanendra|King Mahendra|King Tribhuvan|0
+Q125|What year did Nepal officially adopt its current Constitution?|2015|2007|1990|1951|0

@@ -1,0 +1,50 @@
+Q1|Who wrote 'Romeo and Juliet'?|William Shakespeare|Jane Austen|Charles Dickens|Mark Twain|0
+Q2|What is the main genre of 'Harry Potter'?|Fantasy|Science Fiction|Romance|Mystery|0
+Q3|Who is the author of 'Pride and Prejudice'?|Jane Austen|Emily Brontë|Charlotte Brontë|Virginia Woolf|0
+Q4|Which novel features a character named Atticus Finch?|To Kill a Mockingbird|The Great Gatsby|1984|Moby Dick|0
+Q5|Who wrote 'The Adventures of Tom Sawyer'?|Mark Twain|J.K. Rowling|Ernest Hemingway|F. Scott Fitzgerald|0
+Q6|What is a Haiku?|A Japanese poem|A short story|A novel|A play|0
+Q7|Who wrote 'The Catcher in the Rye'?|J.D. Salinger|George Orwell|Harper Lee|John Steinbeck|0
+Q8|Which book starts with "Call me Ishmael"?|Moby Dick|The Odyssey|Great Expectations|Crime and Punishment|0
+Q9|Who created the detective Sherlock Holmes?|Arthur Conan Doyle|Agatha Christie|Edgar Allan Poe|Raymond Chandler|0
+Q10|Which novel is set on the island of Corsica?|The Count of Monte Cristo|Treasure Island|Robinson Crusoe|Gulliver's Travels|0
+Q11|Who wrote 'Animal Farm'?|George Orwell|Aldous Huxley|Ray Bradbury|Jules Verne|0
+Q12|What kind of book is 'The Hobbit'?|Fantasy|Non-fiction|Biography|History|0
+Q13|Who wrote 'Little Women'?|Louisa May Alcott|Charlotte Brontë|Emily Dickinson|Agatha Christie|0
+Q14|What’s the main theme of '1984'?|Dystopia|Romance|Comedy|Adventure|0
+Q15|Who wrote 'Wuthering Heights'?|Emily Brontë|Jane Austen|Mary Shelley|Virginia Woolf|0
+Q16|Which author is famous for the poem 'The Raven'?|Edgar Allan Poe|Robert Frost|Emily Dickinson|William Wordsworth|0
+Q17|Which novel features the character Jay Gatsby?|The Great Gatsby|Of Mice and Men|The Grapes of Wrath|Catch-22|0
+Q18|Who wrote 'The Odyssey'?|Homer|Virgil|Ovid|Sophocles|0
+Q19|Which novel was written by F. Scott Fitzgerald?|The Great Gatsby|Tender Is the Night|The Sun Also Rises|The Grapes of Wrath|0
+Q20|Who is the author of 'Anne of Green Gables'?|L.M. Montgomery|J.K. Rowling|Agatha Christie|Louisa May Alcott|0
+Q21|What is the literary term for a comparison using "like" or "as"?|Simile|Metaphor|Alliteration|Personification|0
+Q22|Who wrote 'Frankenstein'?|Mary Shelley|Bram Stoker|Edgar Allan Poe|Robert Louis Stevenson|0
+Q23|Which book is a dystopian novel by Aldous Huxley?|Brave New World|Fahrenheit 451|The Road|1984|0
+Q24|Who wrote 'The Chronicles of Narnia'?|C.S. Lewis|J.R.R. Tolkien|Roald Dahl|Philip Pullman|0
+Q25|What is a sonnet?|A 14-line poem|A novel|A short story|A play|0
+Q26|Who wrote 'The Divine Comedy'?|Dante Alighieri|Geoffrey Chaucer|John Milton|Homer|0
+Q27|Which novel features the character Elizabeth Bennet?|Pride and Prejudice|Emma|Sense and Sensibility|Jane Eyre|0
+Q28|Who is the author of 'Jane Eyre'?|Charlotte Brontë|Emily Brontë|Anne Brontë|George Eliot|0
+Q29|What type of literature is a ‘fable’?|Short story with a moral|Novel|Poem|Play|0
+Q30|Who wrote 'Les Misérables'?|Victor Hugo|Charles Dickens|Emile Zola|Alexandre Dumas|0
+Q31|What is the setting of 'Of Mice and Men'?|Great Depression|World War II|Victorian England|American Revolution|0
+Q32|Who wrote 'Don Quixote'?|Miguel de Cervantes|Lope de Vega|Gabriel Garcia Marquez|Pablo Neruda|0
+Q33|What is the main theme in 'The Catcher in the Rye'?|Alienation|Love|War|Adventure|0
+Q34|Who is the author of 'The Picture of Dorian Gray'?|Oscar Wilde|George Bernard Shaw|T.S. Eliot|James Joyce|0
+Q35|What is a protagonist?|Main character|Antagonist|Narrator|Sidekick|0
+Q36|Who wrote 'The Iliad'?|Homer|Virgil|Ovid|Sophocles|0
+Q37|Which novel features a dystopian society controlled by "Big Brother"?|1984|Fahrenheit 451|Brave New World|The Handmaid's Tale|0
+Q38|Who is the author of 'The Grapes of Wrath'?|John Steinbeck|Ernest Hemingway|F. Scott Fitzgerald|William Faulkner|0
+Q39|What is the genre of 'The Fault in Our Stars'?|Young Adult Romance|Science Fiction|Mystery|Fantasy|0
+Q40|Who wrote 'The Road'?|Cormac McCarthy|Stephen King|Neil Gaiman|Kurt Vonnegut|0
+Q41|What literary device is used in "The wind whispered"?|Personification|Metaphor|Simile|Hyperbole|0
+Q42|Who is the author of 'Crime and Punishment'?|Fyodor Dostoevsky|Leo Tolstoy|Anton Chekhov|Vladimir Nabokov|0
+Q43|What is the setting of 'Great Expectations'?|Victorian England|Medieval England|Modern USA|Renaissance Italy|0
+Q44|Who wrote 'The Old Man and the Sea'?|Ernest Hemingway|F. Scott Fitzgerald|John Steinbeck|William Faulkner|0
+Q45|Which author created the character Hercule Poirot?|Agatha Christie|Arthur Conan Doyle|Edgar Allan Poe|Dashiell Hammett|0
+Q46|What is the meaning of ‘allegory’ in literature?|A story with a hidden meaning|A funny story|A true story|A love story|0
+Q47|Who wrote 'The Metamorphosis'?|Franz Kafka|Albert Camus|Jean-Paul Sartre|Marcel Proust|0
+Q48|What is a ‘plot twist’?|Unexpected change in story|Beginning of story|Ending of story|Character description|0
+Q49|Who is the author of 'The Handmaid’s Tale'?|Margaret Atwood|Ursula K. Le Guin|Octavia Butler|Isabel Allende|0
+Q50|What is the literary term for the narrator's perspective?|Point of View|Tone|Setting|Theme|0

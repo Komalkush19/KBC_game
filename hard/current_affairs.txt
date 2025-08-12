@@ -1,0 +1,25 @@
+Q101|What year did the Treaty of Westphalia, marking the start of modern international relations, take place?|1648|1815|1919|1492|0
+Q102|Which treaty established the European Union?|Maastricht Treaty|Treaty of Lisbon|Treaty of Paris|Treaty of Rome|0
+Q103|Who was the first Secretary-General of the United Nations?|Trygve Lie|Dag Hammarskjöld|U Thant|Boutros Boutros-Ghali|0
+Q104|What is the name of the doctrine that aimed to contain communism during the Cold War?|Truman Doctrine|Monroe Doctrine|Marshall Plan|Brezhnev Doctrine|0
+Q105|Which city hosted the first modern Olympic Games?|Athens|Paris|London|Rome|0
+Q106|What year was the United Nations founded?|1945|1918|1939|1960|0
+Q107|Who wrote the 'The Art of War'?|Sun Tzu|Machiavelli|Clausewitz|Kautilya|0
+Q108|Which country was the first to recognize the independence of Bangladesh?|India|Pakistan|China|USA|0
+Q109|Which international organization handles global financial stability?|International Monetary Fund (IMF)|World Bank|World Trade Organization|United Nations|0
+Q110|Which treaty ended World War I?|Treaty of Versailles|Treaty of Tordesillas|Treaty of Ghent|Treaty of Brest-Litovsk|0
+Q111|Who was the longest-serving British Prime Minister in the 20th century?|Margaret Thatcher|Winston Churchill|Tony Blair|Clement Attlee|0
+Q112|What year did the Berlin Wall fall?|1989|1991|1987|1993|0
+Q113|Which country was formerly known as Rhodesia?|Zimbabwe|Zambia|Botswana|South Africa|0
+Q114|Who was the architect of the League of Nations?|Woodrow Wilson|Franklin D. Roosevelt|Theodore Roosevelt|Harry Truman|0
+Q115|What is the term for the policy of apartheid?|Racial segregation|Economic reform|Land redistribution|Freedom movement|0
+Q116|Who was the leader of the Soviet Union during the Cuban Missile Crisis?|Nikita Khrushchev|Joseph Stalin|Leonid Brezhnev|Mikhail Gorbachev|0
+Q117|Which country did the Suez Canal connect?|Mediterranean Sea and Red Sea|Atlantic and Pacific Oceans|Black Sea and Aegean Sea|Indian Ocean and Arabian Sea|0
+Q118|Which treaty created NATO?|Washington Treaty|Paris Treaty|London Treaty|Brussels Treaty|0
+Q119|What was the main goal of the Marshall Plan?|Rebuild Europe after WWII|Prevent Communism|Create NATO|Promote Trade|0
+Q120|Who was the first woman to win a Nobel Prize?|Marie Curie|Rosalind Franklin|Ada Lovelace|Dorothy Hodgkin|0
+Q121|What year did India gain independence from Britain?|1947|1950|1935|1960|0
+Q122|Who was the first Chancellor of Germany?|Otto von Bismarck|Angela Merkel|Helmut Kohl|Konrad Adenauer|0
+Q123|Which war was known as the 'Great War'?|World War I|World War II|Napoleonic Wars|Cold War|0
+Q124|What is the name of the international court that prosecutes war crimes?|International Criminal Court|World Court|UN Tribunal|Global Justice Court|0
+Q125|Who wrote the Universal Declaration of Human Rights?|Eleanor Roosevelt|Franklin D. Roosevelt|John F. Kennedy|Winston Churchill|0

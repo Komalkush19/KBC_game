@@ -1,0 +1,50 @@
+QQ1|Who is the king of the Greek gods?|Zeus|Hades|Poseidon|Apollo|0
+Q2|In Norse mythology, what is the name of the hammer wielded by Thor?|Mjolnir|Gungnir|Draupnir|Stormbreaker|0
+Q3|Which creature has the body of a lion and the head of an eagle?|Griffin|Minotaur|Centaur|Chimera|0
+Q4|Who is the Egyptian god of the sun?|Ra|Osiris|Anubis|Horus|0
+Q5|In Hindu mythology, who is the god of destruction?|Shiva|Vishnu|Brahma|Indra|0
+Q6|What is the home of the Greek gods called?|Mount Olympus|Valhalla|Asgard|Elysium|0
+Q7|Who was the Roman goddess of love?|Venus|Juno|Minerva|Diana|0
+Q8|What creature is part human and part horse?|Centaur|Sphinx|Minotaur|Hydra|0
+Q9|Which hero killed the Minotaur?|Theseus|Perseus|Heracles|Jason|0
+Q10|Who is the messenger of the gods in Greek mythology?|Hermes|Apollo|Ares|Hephaestus|0
+Q11|What is the Norse afterlife for warriors called?|Valhalla|Helheim|Niflheim|Midgard|0
+Q12|In Greek mythology, who is the goddess of the hunt?|Artemis|Athena|Hera|Demeter|0
+Q13|Who is the god of the underworld in Greek mythology?|Hades|Zeus|Poseidon|Ares|0
+Q14|What is the name of the Greek goddess of wisdom?|Athena|Hestia|Demeter|Persephone|0
+Q15|Who is the chief god in Hindu mythology?|Brahma|Shiva|Vishnu|Indra|0
+Q16|Which creature has many heads and is slain by Hercules?|Hydra|Cerberus|Chimera|Cyclops|0
+Q17|Who was the first woman created in Greek mythology?|Pandora|Medusa|Helen|Persephone|0
+Q18|What is the Norse world tree called?|Yggdrasil|Mimir|Bifrost|Fenrir|0
+Q19|Which Roman god is the god of war?|Mars|Jupiter|Neptune|Saturn|0
+Q20|Who is the goddess of the harvest in Greek mythology?|Demeter|Hera|Athena|Artemis|0
+Q21|What is the name of the winged horse in Greek mythology?|Pegasus|Sleipnir|Unicorn|Griffin|0
+Q22|Which Greek hero is famous for his twelve labors?|Heracles|Achilles|Odysseus|Perseus|0
+Q23|Who is the Hindu goddess of wealth?|Lakshmi|Saraswati|Parvati|Durga|0
+Q24|What creature guards the entrance to the Underworld in Greek mythology?|Cerberus|Chimera|Hydra|Minotaur|0
+Q25|Who is the Roman equivalent of the Greek god Zeus?|Jupiter|Neptune|Mars|Apollo|0
+Q26|What is the name of the Greek god of the sea?|Poseidon|Zeus|Hades|Ares|0
+Q27|In Egyptian mythology, who is the god of the afterlife?|Osiris|Ra|Anubis|Horus|0
+Q28|Who is the Greek goddess of love and beauty?|Aphrodite|Hera|Athena|Artemis|0
+Q29|Which mythological creature is a half-man, half-bull?|Minotaur|Centaur|Cyclops|Satyr|0
+Q30|Who is the Norse god of mischief?|Loki|Thor|Odin|Frey|0
+Q31|What is the name of the Greek goddess of the dawn?|Eos|Selene|Nyx|Hecate|0
+Q32|Who was the first king of Rome according to mythology?|Romulus|Remus|Julius Caesar|Numa Pompilius|0
+Q33|Which Greek hero used a wooden horse to conquer Troy?|Odysseus|Achilles|Heracles|Perseus|0
+Q34|In Hindu mythology, who is the preserver god?|Vishnu|Shiva|Brahma|Agni|0
+Q35|Which creature from Greek myth has snakes for hair?|Medusa|Hydra|Siren|Chimera|0
+Q36|Who is the goddess of the moon in Greek mythology?|Selene|Artemis|Hecate|Persephone|0
+Q37|What is the name of the Norse god who rules Asgard?|Odin|Thor|Loki|Freyja|0
+Q38|Who is the Greek god of wine?|Dionysus|Apollo|Ares|Hephaestus|0
+Q39|Which Roman goddess is the protector of women and marriage?|Juno|Venus|Minerva|Ceres|0
+Q40|What is the home of the Norse gods called?|Asgard|Valhalla|Midgard|Helheim|0
+Q41|Who was the mother of Hercules?|Alcmene|Hera|Athena|Aphrodite|0
+Q42|Which Greek god is associated with the forge and fire?|Hephaestus|Ares|Apollo|Hermes|0
+Q43|Who is the Greek goddess of the rainbow?|Iris|Nike|Hestia|Persephone|0
+Q44|What creature is half eagle and half lion in Greek mythology?|Griffin|Phoenix|Sphinx|Chimera|0
+Q45|Which god is known as the messenger in Roman mythology?|Mercury|Apollo|Mars|Jupiter|0
+Q46|In Greek mythology, who is the god of the sun?|Apollo|Helios|Zeus|Hermes|0
+Q47|Who is the goddess of marriage in Greek mythology?|Hera|Athena|Aphrodite|Demeter|0
+Q48|Which mythological creature is known for its fire breath and wings?|Dragon|Phoenix|Griffin|Sphinx|0
+Q49|Who is the Norse goddess associated with love and fertility?|Freyja|Hel|Skadi|Frigg|0
+Q50|In Egyptian mythology, who is the god of chaos and storms?|Set|Ra|Horus|Osiris|0
